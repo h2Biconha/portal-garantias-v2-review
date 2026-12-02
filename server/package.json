@@ -1,0 +1,37 @@
+{
+  "name": "borgwarner-garantia-backend",
+  "version": "1.0.0",
+  "description": "Backend API para o Portal de Garantias BorgWarner do Brasil",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node db/seed.js",
+    "test": "node test-api.js",
+    "test:e2e": "node test-e2e-workflow.js",
+    "test:concurrency": "node test-concurrency.js",
+    "test:interactive": "node test-interactive-functions.js",
+    "test:document-auth": "node test-document-auth.js",
+    "test:features": "node test-new-features.js",
+    "test:diagnosis": "node test-bench-dynamic-diagnosis.js",
+    "test:all": "node scripts/run_test_suite.js",
+    "clean:db": "node scripts/clean_db.js",
+    "validate:syntax": "node scripts/validate_syntax.js",
+    "backup:db": "node scripts/backup_db.js",
+    "restore:db": "node scripts/restore_db.js",
+    "verify:backup": "node scripts/verify_backup.js",
+    "migrate:postgres": "node scripts/migrate_json_to_postgres.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "exceljs": "^4.4.0",
+    "express": "^4.19.2",
+    "fast-xml-parser": "^5.12.1",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.5.0",
+    "pg": "^8.23.1"
+  },
+  "overrides": {
+    "uuid": "11.1.1"
+  }
+}

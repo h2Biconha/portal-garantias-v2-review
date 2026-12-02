@@ -1,0 +1,23 @@
+{
+  "name": "garantiaborgwarner",
+  "version": "1.0.0",
+  "description": "Portal de Garantias BorgWarner do Brasil - Itatiba/SP",
+  "main": "server/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server/server.js",
+    "build": "node server/scripts/validate_syntax.js",
+    "seed": "node server/scripts/seed_demo_process.js",
+    "clean:db": "node server/scripts/clean_db.js",
+    "validate:syntax": "node server/scripts/validate_syntax.js",
+    "test": "npm --prefix server run test:all",
+    "test:all": "npm --prefix server run test:all"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "fast-xml-parser": "^5.12.1",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.5.0"
+  }
+}

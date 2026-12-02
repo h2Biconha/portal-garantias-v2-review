@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Corporativo — Portal de Garantias BorgWarner do Brasil</title>
+  
+  <!-- Tipografia Oficial BorgWarner -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css?v=20261104_login80">
+</head>
+<body class="is-login-screen">
+
+  <div class="login-wrap">
+    <!-- LADO ESQUERDO: INSTITUCIONAL BORGWARNER -->
+    <div class="login-left">
+      <div class="login-brand">
+        <img src="/logo-borgwarner-white.png" alt="BorgWarner" style="height:24px; width:auto; object-fit:contain; display:block;" />
+      </div>
+
+      <div class="login-mid">
+        <div class="eyebrow">Portal de Garantias</div>
+        <h1>Da abertura à conclusão, cada garantia rastreável em um só lugar.</h1>
+        <p>Gestão inteligente de garantias, devoluções e logística reversa — conectando fabricante, distribuidor e transportadora em um único fluxo.</p>
+      </div>
+
+      <div>
+        <div class="login-flow">
+          <span class="flow-chip">Abertura</span><span class="flow-arrow">→</span>
+          <span class="flow-chip">Triagem</span><span class="flow-arrow">→</span>
+          <span class="flow-chip">Análise</span><span class="flow-arrow">→</span>
+          <span class="flow-chip">Coleta</span><span class="flow-arrow">→</span>
+          <span class="flow-chip">Conclusão</span>
+        </div>
+
+        <div class="login-foot" style="margin-top:28px; font-size:12px; color:#8AB4B8;">© 2026 BorgWarner · Ambiente de demonstração</div>
+      </div>
+    </div>
+
+    <!-- LADO DIREITO: FORMULÁRIO DE LOGIN -->
+    <div class="login-right">
+      <div class="login-box">
+        <h2>Acessar o portal</h2>
+        <div class="login-box-sub">Entre com suas credenciais corporativas.</div>
+
+        <form id="login-form">
+          <div class="form-row" style="margin-bottom: 16px;">
+            <label for="login-email">E-mail corporativo</label>
+            <input type="email" id="login-email" placeholder="nome@borgwarner.com ou distribuidor" required autocomplete="username" />
+          </div>
+
+          <div class="form-row" style="margin-bottom: 18px;">
+            <label for="login-password">Senha</label>
+            <input type="password" id="login-password" placeholder="••••••••" required autocomplete="current-password" />
+          </div>
+
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; font-size: 12.5px;">
+            <label style="display: flex; align-items: center; gap: 6px; cursor: pointer; color: var(--gray-600); font-weight: normal; margin: 0;">
+              <input type="checkbox" id="login-remember" checked style="width: auto; margin: 0;" />
+              Lembrar acesso
+            </label>
+            <span style="color: var(--blue-600); font-weight: 600; cursor: pointer;" onclick="alert('Entre em contato com o suporte de TI BorgWarner pelo e-mail suporte.garantias@borgwarner.com');">Esqueci minha senha</span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block" id="btn-login-submit">
+            Entrar
+          </button>
+        </form>
+
+        <div id="login-error-msg" style="display: none; margin-top: 14px; padding: 10px 12px; background: var(--red-50); border: 1px solid var(--red-100); color: var(--red-700); border-radius: var(--radius-sm); font-size: 13px;"></div>
+
+        <!-- ACESSO RÁPIDO PARA DEMONSTRAÇÃO E HOMOLOGAÇÃO -->
+        <div class="login-demo">
+          <div class="login-demo-title">
+            <span>Contas de demonstracao rapida (clique para preencher):</span>
+          </div>
+          <div class="login-demo-grid">
+            <button type="button" class="btn btn-secondary btn-sm" onclick="fillCredentials('contato@distribuidorapaulista.com.br', '123456')">
+              Distribuidora Paulista (SP - Fornecedor)
+            </button>
+            <button type="button" class="btn btn-secondary btn-sm" onclick="fillCredentials('garantias@cbdautomotiva.com.br', '123456')">
+              CBD Automotiva (PR - Fornecedor Interestadual)
+            </button>
+            <button type="button" class="btn btn-secondary btn-sm" onclick="fillCredentials('rafael.nunes@borgwarner.com', '123456')">
+              Analista de Qualidade (BorgWarner Itatiba)
+            </button>
+            <button type="button" class="btn btn-secondary btn-sm" onclick="fillCredentials('operacoes@logex.com.br', '123456')">
+              LogEx Cargas (Transportadora)
+            </button>
+          </div>
+        </div>
+
+        <div style="margin-top: 24px; text-align: center; font-size: 11.5px; color: var(--gray-500);">
+          BorgWarner do Brasil Ltda. · CNPJ 61.881.058/0001-86 · Planta de Itatiba/SP
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toast-container"></div>
+
+  <script>
+    function showToast(title, message, type = 'info') {
+      const container = document.getElementById('toast-container');
+      if (!container) return;
+      const toast = document.createElement('div');
+      toast.className = `toast toast-${type}`;
+      toast.innerHTML = `
+        <div style="flex:1;">
+          <div class="toast-title">${title}</div>
+          <div class="toast-msg">${message}</div>
+        </div>
+      `;
+      container.appendChild(toast);
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(10px)';
+        setTimeout(() => toast.remove(), 250);
+      }, 4000);
+    }
+
+    function fillCredentials(email, password) {
+      document.getElementById('login-email').value = email;
+      document.getElementById('login-password').value = password;
+      const errorEl = document.getElementById('login-error-msg');
+      if (errorEl) errorEl.style.display = 'none';
+    }
+
+    function redirectUser(role) {
+      if (role === 'FORNECEDOR') {
+        window.location.href = 'fornecedor.html';
+      } else if (role === 'ANALISTA_QUALIDADE' || role === 'ADMIN') {
+        window.location.href = 'qualidade.html';
+      } else if (role === 'TRANSPORTADORA') {
+        window.location.href = 'transportadora.html';
+      } else {
+        window.location.href = 'index.html';
+      }
+    }
+
+    // Checagem prévia de autenticação existente
+    const apiBase = window.location.pathname.startsWith('/garantiabw') ? '/garantiabw' : '';
+    (async function checkExistingAuth() {
+      const token = localStorage.getItem('bw_token');
+      if (!token) return;
+
+      try {
+        const res = await fetch(apiBase + '/api/auth/me', {
+          headers: { 'Authorization': `Bearer ${token}` }
+        });
+        if (res.ok) {
+          const data = await res.json();
+          if (data && data.user) {
+            redirectUser(data.user.role);
+          }
+        } else {
+          localStorage.removeItem('bw_token');
+          localStorage.removeItem('bw_user');
+        }
+      } catch (err) {
+        // Falha de rede silenciosa; mantém tela de login
+      }
+    })();
+
+    document.getElementById('login-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const email = document.getElementById('login-email').value.trim();
+      const password = document.getElementById('login-password').value;
+      const errorEl = document.getElementById('login-error-msg');
+      const submitBtn = document.getElementById('btn-login-submit');
+
+      errorEl.style.display = 'none';
+      submitBtn.disabled = true;
+      submitBtn.innerText = 'Autenticando...';
+
+      try {
+        const res = await fetch(apiBase + '/api/auth/login', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email, password })
+        });
+
+        const data = await res.json();
+
+        if (!res.ok) {
+          throw new Error(data.error || 'Falha ao autenticar.');
+        }
+
+        localStorage.setItem('bw_token', data.token);
+        localStorage.setItem('bw_user', JSON.stringify(data.user));
+
+        showToast('Autenticado com Sucesso', `Bem-vindo, ${data.user.name}!`, 'success');
+        setTimeout(() => redirectUser(data.user.role), 300);
+
+      } catch (err) {
+        errorEl.innerText = err.message;
+        errorEl.style.display = 'block';
+        showToast('Falha no Acesso', err.message, 'error');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerText = 'Acessar Sistema';
+      }
+    });
+  </script>
+</body>
+</html>

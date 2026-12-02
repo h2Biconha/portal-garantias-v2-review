@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laudo Tecnico Pericial — BorgWarner do Brasil</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css?v=20261104_zoom85">
+
+  <style>
+    /* ESTILOS ESPECIFICOS PARA LAUDO FORM PIG E IMPRESSAO */
+    body {
+      background-color: var(--gray-100);
+      color: var(--gray-900);
+      margin: 0;
+      padding: 0;
+      font-family: 'Montserrat', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    .laudo-toolbar {
+      background: #0B1F2A;
+      color: #fff;
+      padding: 12px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .laudo-toolbar-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .laudo-toolbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .laudo-page-wrap {
+      max-width: 960px;
+      margin: 32px auto;
+      padding: 0 16px;
+    }
+
+    .laudo-sheet {
+      background: #ffffff;
+      padding: 32px 36px;
+      border: 1px solid var(--gray-300);
+      border-radius: var(--radius-sm);
+      box-shadow: 0 8px 30px rgba(10, 25, 48, 0.08);
+      font-size: 11px;
+      line-height: 1.4;
+      color: #111;
+      position: relative;
+    }
+
+    /* TABELA DE CABECALHO FORM PIG */
+    .pig-header-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 14px;
+      border-bottom: 2px solid #000;
+      padding-bottom: 10px;
+    }
+
+    .pig-header-table td {
+      vertical-align: top;
+      font-size: 10px;
+    }
+
+    .pig-brand-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 26px;
+      font-weight: 900;
+      letter-spacing: 1.5px;
+      color: #000;
+      text-align: right;
+      line-height: 1;
+    }
+
+    .pig-report-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 15px;
+      font-weight: 800;
+      margin: 12px 0 4px 0;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #000;
+    }
+
+    .pig-material-analyzed {
+      font-size: 11px;
+      margin-bottom: 14px;
+      color: #222;
+    }
+
+    .pig-box {
+      border: 1px solid #000;
+      padding: 10px 12px;
+      margin-bottom: 14px;
+      background: #fafafa;
+    }
+
+    .pig-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px 16px;
+    }
+
+    .pig-grid-3 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 8px 16px;
+    }
+
+    .pig-field-label {
+      font-weight: 700;
+      color: #000;
+    }
+
+    .pig-field-value {
+      color: #222;
+    }
+
+    .pig-section-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 11px;
+      margin-top: 14px;
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      color: #000;
+      border-left: 3px solid #000;
+      padding-left: 6px;
+    }
+
+    .pig-code-box {
+      background: #f4f4f4;
+      border: 1px solid #ccc;
+      padding: 6px 10px;
+      font-weight: 600;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      margin-bottom: 8px;
+    }
+
+    .pig-text-justified {
+      text-align: justify;
+      margin-bottom: 10px;
+      font-size: 10.5px;
+      line-height: 1.45;
+      color: #111;
+      padding: 4px 0;
+    }
+
+    .pig-result-container {
+      margin: 16px 0;
+      padding: 12px;
+      border: 2px solid #000;
+      font-size: 13px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      background: #fff;
+    }
+
+    .pig-checkbox-box {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 16px;
+      height: 16px;
+      border: 2px solid #000;
+      margin-right: 6px;
+      font-size: 12px;
+      font-weight: 900;
+    }
+
+    .pig-photo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 10px;
+      margin-bottom: 16px;
+    }
+
+    .pig-photo-card {
+      border: 1px solid #999;
+      padding: 6px;
+      text-align: center;
+      background: #fafafa;
+      border-radius: 2px;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .pig-photo-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    }
+
+    .pig-photo-img {
+      width: 100%;
+      height: 140px;
+      object-fit: cover;
+      border: 1px solid #ccc;
+      background: #eee;
+      display: block;
+    }
+
+    .pig-photo-caption {
+      font-size: 9.5px;
+      font-weight: 700;
+      margin-top: 6px;
+      color: #111;
+    }
+
+    .pig-disclaimer-box {
+      border: 1px solid #c0392b;
+      background: #fdf3f2;
+      color: #9a2e22;
+      padding: 10px 14px;
+      font-size: 10px;
+      text-align: center;
+      font-weight: 600;
+      line-height: 1.4;
+      margin: 14px 0;
+      border-radius: 2px;
+    }
+
+    .pig-footer-table {
+      width: 100%;
+      border-top: 1.5px solid #000;
+      margin-top: 18px;
+      padding-top: 10px;
+      font-size: 9px;
+    }
+
+    .pig-form-code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9px;
+      color: #555;
+      text-align: right;
+      font-weight: 600;
+    }
+
+    /* ESTADO DE BUSCA / EMPTY STATE */
+    .search-card {
+      background: #fff;
+      border: 1px solid var(--gray-300);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      text-align: center;
+      max-width: 580px;
+      margin: 40px auto;
+      box-shadow: var(--shadow-md);
+    }
+
+    /* REGRAS OFICIAIS DE IMPRESSAO A4 */
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      .laudo-page-wrap {
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+      .laudo-sheet {
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+        width: 100% !important;
+      }
+      .pig-photo-card {
+        cursor: default !important;
+        transform: none !important;
+        box-shadow: none !important;
+        page-break-inside: avoid;
+      }
+      .pig-photo-grid {
+        page-break-inside: avoid;
+      }
+      @page {
+        size: A4 portrait;
+        margin: 12mm 15mm;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- BARRA DE FERRAMENTAS SUPERIOR (NAO IMPRESSA) -->
+  <header class="laudo-toolbar no-print">
+    <div class="laudo-toolbar-brand">
+      <img src="/logo-borgwarner-white.png" alt="BorgWarner" style="height: 18px; width: auto; object-fit: contain; display: block;" />
+      <div>
+        <div style="font-weight: 700; font-size: 14px; font-family: 'Montserrat', sans-serif;">Portal de Garantias BorgWarner do Brasil</div>
+        <div style="font-size: 11px; color: #7FD4D8;">Laudo Técnico Oficial · Planta Itatiba/SP</div>
+      </div>
+    </div>
+
+    <div class="laudo-toolbar-actions">
+      <!-- BUSCA RAPIDA POR PROTOCOLO OU ID -->
+      <div style="display: flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.08); padding: 4px 8px; border-radius: var(--radius-sm); border: 1px solid rgba(255,255,255,0.15);">
+        <input type="text" id="quick-protocol-input" placeholder="Protocolo ou ID..." style="background: transparent; border: none; color: #fff; font-size: 12px; font-family: 'JetBrains Mono', monospace; outline: none; width: 140px;">
+        <button class="btn btn-secondary btn-sm" id="btn-quick-search" style="padding: 4px 8px; font-size: 11px;">
+          Buscar
+        </button>
+      </div>
+
+      <button class="btn btn-primary btn-sm" id="btn-print" title="Imprimir laudo em formato oficial A4">
+        <svg class="svg-ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+        Imprimir / Salvar PDF
+      </button>
+
+      <button class="btn btn-secondary btn-sm" id="btn-download-html" title="Baixar arquivo HTML do Laudo">
+        <svg class="svg-ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+        Baixar HTML
+      </button>
+
+      <button class="btn btn-secondary btn-sm" id="btn-back" title="Retornar a pagina anterior">
+        <svg class="svg-ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+        Voltar
+      </button>
+    </div>
+  </header>
+
+  <!-- RECIPIENTE PRINCIPAL DO LAUDO -->
+  <div class="laudo-page-wrap">
+    
+    <!-- TELA DE BUSCA (QUANDO NENHUM ID INFORMADO OU NAO ENCONTRADO) -->
+    <div id="lookup-view" class="search-card no-print" style="display: none;">
+      <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--blue-50); color: var(--blue-600); display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;">
+        <svg class="svg-ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+      </div>
+      <h2 style="font-size: 18px; margin-bottom: 8px;">Consulta de Laudo Tecnico Oficial</h2>
+      <p style="color: var(--gray-600); font-size: 13px; margin-bottom: 20px;">
+        Informe o Protocolo BorgWarner (ex: <code style="font-family: 'JetBrains Mono'; color: var(--blue-600);">BW-2026-0001</code>) ou o identificador do processo para carregar o Laudo Técnico Oficial.
+      </p>
+
+      <div style="display: flex; gap: 8px; justify-content: center; margin-bottom: 24px;">
+        <input type="text" id="manual-protocol-input" placeholder="Ex: BW-2026-0001" style="width: 260px; padding: 10px 14px; border: 1px solid var(--gray-300); border-radius: var(--radius-sm); font-size: 14px; font-family: 'JetBrains Mono', monospace; text-transform: uppercase;">
+        <button class="btn btn-primary" id="btn-manual-search">
+          Visualizar Laudo
+        </button>
+      </div>
+
+      <div id="lookup-error" style="display: none; padding: 10px; background: var(--red-50); color: var(--red-700); border: 1px solid var(--red-200); border-radius: var(--radius-sm); font-size: 12.5px; margin-bottom: 16px;"></div>
+
+      <div id="recent-warranties-container" style="display: none; text-align: left; border-top: 1px solid var(--gray-200); padding-top: 18px;">
+        <div style="font-size: 12px; font-weight: 700; color: var(--gray-600); margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.5px;">Garantias Recentes Disponiveis</div>
+        <div id="recent-warranties-list" style="display: flex; flex-direction: column; gap: 8px;"></div>
+      </div>
+    </div>
+
+    <!-- FOLHA DO DOCUMENTO OFICIAL FORM PIG -->
+    <article id="laudo-sheet" class="laudo-sheet" style="display: none;">
+      <!-- CABECALHO REGULAMENTAR -->
+      <table class="pig-header-table">
+        <tr>
+          <td style="width: 38%;">
+            <strong style="font-size: 11px;">BorgWarner do Brasil Ltda.</strong><br>
+            Av. Fioravante Piovani, 2500 - Cep 13257-700<br>
+            Itatiba - Sao Paulo - Brasil<br>
+            CNPJ: 61.881.058/0001-86 · IE: 382.025.224.116
+          </td>
+          <td style="width: 32%;">
+            Telefones: 55 (11) 3183 0505 / 0532<br>
+            SAC: 0800 722 5701<br>
+            WhatsApp: +55 (11) 94235-1797<br>
+            garantia@borgwarner.com
+          </td>
+          <td style="width: 30%; text-align: right;">
+            <div class="pig-brand-title"><img src="/logo-borgwarner-dark.png" alt="BORGWARNER" style="height: 22px; width: auto; object-fit: contain;" /></div>
+            <div id="laudo-emission-city-date" style="font-size: 10px; color: #444; margin-top: 4px;">Itatiba, -- de ------ de ----</div>
+            <div style="font-size: 10px; font-weight: 700; color: #000; margin-top: 2px;">
+              Protocolo: <span id="laudo-protocol-text" style="font-family: 'JetBrains Mono', monospace;">BW-2026-XXXX</span>
+            </div>
+          </td>
+        </tr>
+      </table>
+
+      <!-- TITULO DO LAUDO -->
+      <div class="pig-report-title">Laudo de Analise de Garantia</div>
+      <div class="pig-material-analyzed">
+        <strong>Material Analisado:</strong> <span id="laudo-material-type">Turboalimentador / Sistema Termico</span>
+      </div>
+
+      <!-- QUADRO 1: DADOS CADASTRAIS E OPERACIONAIS (17 CAMPOS DA PLANILHA) -->
+      <div class="pig-box">
+        <div class="pig-grid-2" style="margin-bottom: 6px;">
+          <div><span class="pig-field-label">Distribuidor / Cliente:</span> <span id="laudo-supplier-name" class="pig-field-value">--</span></div>
+          <div><span class="pig-field-label">Cliente Final / Solicitante:</span> <span id="laudo-customer-name" class="pig-field-value">--</span></div>
+        </div>
+        <div class="pig-grid-3" style="margin-bottom: 6px;">
+          <div><span class="pig-field-label">Cidade / UF:</span> <span id="laudo-city-uf" class="pig-field-value">--</span></div>
+          <div><span class="pig-field-label">CNPJ Distribuidor:</span> <span id="laudo-supplier-cnpj" class="pig-field-value">--</span></div>
+          <div><span class="pig-field-label">Protocolo BW:</span> <span id="laudo-protocol-sub" class="pig-field-value" style="font-family: 'JetBrains Mono'; font-weight: 700;">--</span></div>
+        </div>
+        <div class="pig-grid-3" style="margin-bottom: 6px;">
+          <div><span class="pig-field-label">NF de Remessa:</span> <span id="laudo-invoice-info" class="pig-field-value">--</span></div>
+          <div><span class="pig-field-label">P/N BorgWarner:</span> <span id="laudo-part-number" class="pig-field-value" style="font-family: 'JetBrains Mono'; font-weight: 700;">--</span></div>
+          <div><span class="pig-field-label">S/N Plaqueta:</span> <span id="laudo-serial-number" class="pig-field-value" style="font-family: 'JetBrains Mono'; font-weight: 700;">--</span></div>
+        </div>
+        <div class="pig-grid-2">
+          <div><span class="pig-field-label">Veiculo / Motorizacao:</span> <span id="laudo-vehicle-info" class="pig-field-value">--</span></div>
+          <div><span class="pig-field-label">Quilometragem Rodada:</span> <span id="laudo-km-info" class="pig-field-value">--</span></div>
+        </div>
+      </div>
+
+      <!-- SECAO 1: DEFEITO RECLAMADO -->
+      <div class="pig-section-title">1 - Defeito Reclamado pelo Cliente</div>
+      <div class="pig-code-box" id="laudo-claimed-defect">Codigo: -- — Descricao: --</div>
+      <div class="pig-text-justified" id="laudo-claimed-notes" style="font-style: italic; color: #444; margin-bottom: 6px;">
+        Relato do cliente registrado no ato da solicitacao.
+      </div>
+
+      <!-- SECAO 2: DIAGNOSTICO DE ENGENHARIA -->
+      <div class="pig-section-title">2 - Resultado da Analise Tecnica Laboratorial</div>
+      <div class="pig-code-box" id="laudo-diagnostic-defect">Codigo: -- — Descricao: --</div>
+
+      <!-- SECAO 3: PARECER TECNICO -->
+      <div class="pig-section-title">3 - Parecer Tecnico da Engenharia de Qualidade</div>
+      <div class="pig-text-justified" id="laudo-technical-opinion">
+        Analise tecnica e desmontagem estrutural conduzida nos laboratorios da BorgWarner de Itatiba/SP.
+      </div>
+
+      <!-- SECAO 4: COMENTARIOS ADICIONAIS -->
+      <div class="pig-section-title">4 - Comentarios Adicionais de Montagem e Periferia</div>
+      <div class="pig-text-justified" id="laudo-additional-comments">
+        Nenhum comentario complementar registrado.
+      </div>
+
+      <!-- SECAO 5: CONCLUSAO FINAL (PROCEDENTE / IMPROCEDENTE) -->
+      <div class="pig-result-container">
+        <span style="font-family: 'Montserrat', sans-serif;">5 - Conclusao Final da Garantia:</span>
+        <span id="conclusao-procedente-box" style="display: inline-flex; align-items: center;">
+          <span class="pig-checkbox-box" id="chk-procedente"></span> PROCEDENTE
+        </span>
+        <span id="conclusao-improcedente-box" style="display: inline-flex; align-items: center;">
+          <span class="pig-checkbox-box" id="chk-improcedente"></span> IMPROCEDENTE
+        </span>
+      </div>
+
+      <!-- SECAO 6: PRANCHA TECNICA DE 6 EVIDENCIAS FOTOGRAFICAS -->
+      <div class="pig-section-title">6 - Evidencias Fotograficas e Registros Microscopicos de Bancada</div>
+      <div class="pig-photo-grid" id="laudo-photo-grid">
+        <!-- FOTO 6.1 -->
+        <div class="pig-photo-card" data-idx="1">
+          <img class="pig-photo-img" id="img-6-1" src="" alt="6.1 Vista Geral">
+          <div class="pig-photo-caption" id="caption-6-1">6.1 - Vista Geral do Componente</div>
+        </div>
+        <!-- FOTO 6.2 -->
+        <div class="pig-photo-card" data-idx="2">
+          <img class="pig-photo-img" id="img-6-2" src="" alt="6.2 Plaqueta Identificadora">
+          <div class="pig-photo-caption" id="caption-6-2">6.2 - Plaqueta Identificadora (P/N e S/N)</div>
+        </div>
+        <!-- FOTO 6.3 -->
+        <div class="pig-photo-card" data-idx="3">
+          <img class="pig-photo-img" id="img-6-3" src="" alt="6.3 Mancal e Eixo">
+          <div class="pig-photo-caption" id="caption-6-3">6.3 - Contorno do mancal no eixo</div>
+        </div>
+        <!-- FOTO 6.4 -->
+        <div class="pig-photo-card" data-idx="4">
+          <img class="pig-photo-img" id="img-6-4" src="" alt="6.4 Superaquecimento">
+          <div class="pig-photo-caption" id="caption-6-4">6.4 - Marcas de superaquecimento</div>
+        </div>
+        <!-- FOTO 6.5 -->
+        <div class="pig-photo-card" data-idx="5">
+          <img class="pig-photo-img" id="img-6-5" src="" alt="6.5 Vedacao / Silicone">
+          <div class="pig-photo-caption" id="caption-6-5">6.5 - Silicone no retorno de oleo</div>
+        </div>
+        <!-- FOTO 6.6 -->
+        <div class="pig-photo-card" data-idx="6">
+          <img class="pig-photo-img" id="img-6-6" src="" alt="6.6 Admissao / Compressor">
+          <div class="pig-photo-caption" id="caption-6-6">6.6 - Sujidade e marcas na carcaca</div>
+        </div>
+      </div>
+
+      <!-- TERMO OFICIAL DE DEVOLUCAO DE PECA DESMONTADA -->
+      <div class="pig-disclaimer-box">
+        Apos a analise do turbo, ele sera devolvido desmontado para evitar possiveis danos aos componentes essenciais, assegurando a viabilidade de remanufatura em uma futura oportunidade, bem como a prova visual das evidencias constatadas na peca e devidamente descritas no laudo.
+      </div>
+
+      <!-- RODAPE TECNICO -->
+      <table class="pig-footer-table">
+        <tr>
+          <td style="width: 70%;">
+            <strong>Garantia e Assistencia Tecnica</strong><br>
+            BorgWarner Emissions, Thermal and Turbo Systems do Brasil<br>
+            Analista Responsavel: <span id="laudo-analyst-name">Engenharia de Qualidade BorgWarner</span>
+          </td>
+          <td class="pig-form-code">
+            Laudo Técnico Oficial BorgWarner
+          </td>
+        </tr>
+      </table>
+    </article>
+
+  </div>
+
+  <!-- MODAL DE ZOOM DE FOTO TECNICA (PADRAO MAX-H 90VH) -->
+  <div id="modal-photo-zoom" class="modal-backdrop no-print" style="display: none; position: fixed; inset: 0; background: rgba(10, 25, 48, 0.85); align-items: center; justify-content: center; z-index: 250;">
+    <div class="modal-box" style="max-height: 90vh; width: 90%; max-width: 800px; display: flex; flex-direction: column; overflow: hidden; background: #fff; border-radius: var(--radius-md);">
+      <div class="modal-header" style="flex-shrink: 0; padding: 14px 20px; border-bottom: 1px solid var(--gray-200); display: flex; justify-content: space-between; align-items: center;">
+        <h3 id="zoom-modal-title" style="font-size: 15px; margin: 0; font-family: 'Montserrat', sans-serif;">Evidencia Fotografica Oficial</h3>
+        <button id="btn-close-zoom" class="btn btn-secondary btn-sm" style="padding: 4px 8px;">
+          Fechar
+        </button>
+      </div>
+      <div class="modal-body" style="overflow-y: auto; flex: 1; padding: 20px; text-align: center; background: #111;">
+        <img id="zoom-modal-img" src="" alt="Zoom" style="max-width: 100%; max-height: 60vh; object-fit: contain; border-radius: 4px; box-shadow: 0 4px 20px rgba(0,0,0,0.5);">
+        <div id="zoom-modal-caption" style="color: #eee; font-size: 13px; font-weight: 600; margin-top: 12px;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCRIPT DE INICIALIZACAO E CARREGAMENTO DO LAUDO -->
+  <script>
+    (function () {
+      let currentWarranty = null;
+      let currentSupplier = null;
+
+      const urlParams = new URLSearchParams(window.location.search);
+      const initialId = urlParams.get('id');
+
+      // Elementos do DOM
+      const lookupView = document.getElementById('lookup-view');
+      const laudoSheet = document.getElementById('laudo-sheet');
+      const lookupError = document.getElementById('lookup-error');
+      const quickInput = document.getElementById('quick-protocol-input');
+      const manualInput = document.getElementById('manual-protocol-input');
+
+      // Botoes da toolbar
+      document.getElementById('btn-print').addEventListener('click', function () {
+        window.print();
+      });
+
+      document.getElementById('btn-download-html').addEventListener('click', function () {
+        if (!currentWarranty) return;
+        const filename = 'Laudo-' + (currentWarranty.protocol || 'BW') + '.html';
+        const content = '<!DOCTYPE html>\n<html>\n' + document.documentElement.innerHTML + '\n</html>';
+        const blob = new Blob([content], { type: 'text/html;charset=utf-8' });
+        const link = document.createElement('a');
+        link.href = URL.createObjectURL(blob);
+        link.download = filename;
+        link.click();
+      });
+
+      document.getElementById('btn-back').addEventListener('click', function () {
+        if (window.history.length > 1) {
+          window.history.back();
+        } else {
+          window.location.href = '/login';
+        }
+      });
+
+      document.getElementById('btn-quick-search').addEventListener('click', function () {
+        const val = (quickInput.value || '').trim();
+        if (val) loadLaudo(val);
+      });
+
+      quickInput.addEventListener('keypress', function (e) {
+        if (e.key === 'Enter') {
+          const val = (quickInput.value || '').trim();
+          if (val) loadLaudo(val);
+        }
+      });
+
+      document.getElementById('btn-manual-search').addEventListener('click', function () {
+        const val = (manualInput.value || '').trim();
+        if (val) loadLaudo(val);
+      });
+
+      manualInput.addEventListener('keypress', function (e) {
+        if (e.key === 'Enter') {
+          const val = (manualInput.value || '').trim();
+          if (val) loadLaudo(val);
+        }
+      });
+
+      // Modais de Zoom
+      const modalZoom = document.getElementById('modal-photo-zoom');
+      const zoomImg = document.getElementById('zoom-modal-img');
+      const zoomTitle = document.getElementById('zoom-modal-title');
+      const zoomCaption = document.getElementById('zoom-modal-caption');
+
+      const photoGridContainer = document.getElementById('laudo-photo-grid');
+      if (photoGridContainer) {
+        photoGridContainer.addEventListener('click', function (e) {
+          const card = e.target.closest('.pig-photo-card');
+          if (!card) return;
+          const img = card.querySelector('img');
+          const cap = card.querySelector('.pig-photo-caption');
+          if (img && img.src) {
+            zoomImg.src = img.src;
+            zoomTitle.textContent = cap ? cap.textContent : 'Evidencia Fotografica';
+            zoomCaption.textContent = cap ? cap.textContent : '';
+            modalZoom.style.display = 'flex';
+          }
+        });
+      }
+
+      document.getElementById('btn-close-zoom').addEventListener('click', function () {
+        modalZoom.style.display = 'none';
+      });
+
+      modalZoom.addEventListener('click', function (e) {
+        if (e.target === modalZoom) {
+          modalZoom.style.display = 'none';
+        }
+      });
+
+      // Carregar Laudo
+      async function loadLaudo(idOrProtocol) {
+        lookupError.style.display = 'none';
+        lookupError.textContent = '';
+
+        try {
+          const apiBase = window.location.pathname.startsWith('/garantiabw') ? '/garantiabw' : '';
+          const res = await fetch(apiBase + '/api/warranties/' + encodeURIComponent(idOrProtocol) + '/laudo?format=json');
+          if (!res.ok) {
+            throw new Error('Garantia ou Laudo nao encontrado para o identificador informado.');
+          }
+
+          const data = await res.json();
+          currentWarranty = data.warranty;
+          currentSupplier = data.supplier || {};
+
+          renderLaudo(currentWarranty, currentSupplier);
+
+          // Atualizar URL sem recarregar pagina
+          const newUrl = window.location.pathname + '?id=' + encodeURIComponent(currentWarranty.protocol || currentWarranty.id);
+          window.history.replaceState({ path: newUrl }, '', newUrl);
+
+          lookupView.style.display = 'none';
+          laudoSheet.style.display = 'block';
+
+        } catch (err) {
+          lookupError.textContent = err.message || 'Erro ao carregar dados do laudo.';
+          lookupError.style.display = 'block';
+          lookupView.style.display = 'block';
+          laudoSheet.style.display = 'none';
+        }
+      }
+
+      function renderLaudo(w, s) {
+        // Cabecalho e Datas
+        const laudoDate = w.laudo_date ? new Date(w.laudo_date) : new Date();
+        const dateFormatted = laudoDate.toLocaleDateString('pt-BR', { day: '2-digit', month: 'long', year: 'numeric' });
+        document.getElementById('laudo-emission-city-date').textContent = 'Itatiba, ' + dateFormatted;
+        document.getElementById('laudo-protocol-text').textContent = w.protocol || 'BW-2026-XXXX';
+        document.getElementById('laudo-protocol-sub').textContent = w.protocol || 'BW-2026-XXXX';
+
+        // Material Analisado
+        const matType = w.product_line === 'TURBOS' 
+          ? 'Turboalimentador BorgWarner / Schwitzer' 
+          : 'Sistema Termico (Embreagem Viscosa / Ventilador)';
+        document.getElementById('laudo-material-type').textContent = matType;
+
+        // Dados Cadastrais
+        document.getElementById('laudo-supplier-name').textContent = s.company_name || w.customer_name || 'Distribuidor Autorizado';
+        document.getElementById('laudo-customer-name').textContent = w.customer_name || 'Nao informado';
+        document.getElementById('laudo-city-uf').textContent = (s.city ? s.city + ' / ' : '') + (s.state || 'SP');
+        document.getElementById('laudo-supplier-cnpj').textContent = s.cnpj || w.customer_cnpj || 'Nao informado';
+
+        const nfInfo = (w.warranty_invoice_number || 'Sem NF') + 
+          (w.warranty_invoice_date ? ' (' + w.warranty_invoice_date + ')' : '') +
+          (w.warranty_invoice_cfop ? ' · CFOP ' + w.warranty_invoice_cfop : '');
+        document.getElementById('laudo-invoice-info').textContent = nfInfo;
+
+        document.getElementById('laudo-part-number').textContent = w.part_number || 'Nao informado';
+        document.getElementById('laudo-serial-number').textContent = w.serial_number || 'Nao informado';
+
+        const vehParts = [];
+        if (w.vehicle_brand && String(w.vehicle_brand).trim()) vehParts.push(String(w.vehicle_brand).trim());
+        if (w.vehicle_model && String(w.vehicle_model).trim()) vehParts.push(String(w.vehicle_model).trim());
+        if (w.vehicle_year) vehParts.push('(' + w.vehicle_year + ')');
+        const vehName = vehParts.join(' ');
+        const engineStr = (w.vehicle_engine && String(w.vehicle_engine).trim())
+          ? ' - Motor ' + String(w.vehicle_engine).trim()
+          : '';
+        const vehicleDisplay = (vehName + engineStr).trim() || 'Nao informado';
+        document.getElementById('laudo-vehicle-info').textContent = vehicleDisplay;
+
+        const kmVal = w.total_km !== undefined && w.total_km !== null && Number(w.total_km) > 0
+          ? Number(w.total_km)
+          : (w.final_km !== undefined && w.final_km !== null && Number(w.final_km) > 0 ? Number(w.final_km) : null);
+        const kmDisplay = kmVal !== null ? (kmVal.toLocaleString('pt-BR') + ' km') : 'Nao informado';
+        document.getElementById('laudo-km-info').textContent = kmDisplay;
+
+        // Seção 1: Defeito Reclamado
+        document.getElementById('laudo-claimed-defect').textContent = 'Codigo: ' + (w.claimed_defect_code || 'ND') + ' — Descricao: ' + (w.claimed_defect_description || 'Defeito nao especificado');
+        document.getElementById('laudo-claimed-notes').textContent = w.claimed_notes ? ('Observacoes: ' + w.claimed_notes) : 'Sem notas de campo complementares registradas.';
+
+        // Seção 2: Diagnostico
+        document.getElementById('laudo-diagnostic-defect').textContent = 'Codigo: ' + (w.diagnostic_code || 'ND') + ' — Descricao: ' + (w.diagnostic_description || 'Em avaliacao laboratorial');
+
+        // Seção 3: Parecer Tecnico
+        document.getElementById('laudo-technical-opinion').textContent = w.technical_opinion || 'Analise tecnica em andamento nos laboratorios de qualidade da fabrica de Itatiba.';
+
+        // Seção 4: Comentarios Adicionais
+        document.getElementById('laudo-additional-comments').textContent = w.additional_comments || 'Nenhum comentario complementar registrado.';
+
+        // Seção 5: Conclusão Final
+        const isProc = w.warranty_result === 'PROCEDENTE' || w.status === 'LAUDO_EMITIDO_PROCEDENTE' || w.status === 'CREDITO_GERADO' || w.status === 'TROCA_AUTORIZADA';
+        const isImproc = w.warranty_result === 'IMPROCEDENTE' || w.status === 'LAUDO_EMITIDO_IMPROCEDENTE' || w.status === 'TRIAGEM_REPROVADA';
+        const chkProc = document.getElementById('chk-procedente');
+        const chkImproc = document.getElementById('chk-improcedente');
+        if (chkProc) chkProc.textContent = isProc ? 'X' : '';
+        if (chkImproc) chkImproc.textContent = isImproc ? 'X' : '';
+
+        // Seção 6: Fotos da Prancha (Coleta Estrita de Fotos Reais)
+        const attachedPhotos = [];
+        for (let i = 1; i <= 6; i++) {
+          const url = w['photo_' + i + '_url'];
+          if (url && typeof url === 'string' && url.trim() !== '') {
+            attachedPhotos.push({
+              url: url.trim(),
+              caption: w['photo_' + i + '_caption'] || ('6.' + i + ' - Evidencia tecnica')
+            });
+          }
+        }
+        if (Array.isArray(w.photos)) {
+          w.photos.forEach(function (p) {
+            if (!p) return;
+            const photoUrl = typeof p === 'string' ? p : (p.url || null);
+            if (photoUrl && typeof photoUrl === 'string' && photoUrl.trim() !== '') {
+              const alreadyExists = attachedPhotos.some(function (item) { return item.url === photoUrl.trim(); });
+              if (!alreadyExists) {
+                const caption = (typeof p === 'object' && p.caption)
+                  ? p.caption
+                  : (w['photo_' + (attachedPhotos.length + 1) + '_caption'] || ('6.' + (attachedPhotos.length + 1) + ' - Evidencia tecnica'));
+                attachedPhotos.push({
+                  url: photoUrl.trim(),
+                  caption: caption
+                });
+              }
+            }
+          });
+        }
+
+        const photoGrid = document.getElementById('laudo-photo-grid');
+        if (photoGrid) {
+          if (attachedPhotos.length === 0) {
+            photoGrid.style.display = 'block';
+            photoGrid.innerHTML = '<div style="border: 1px dashed #999; padding: 18px; text-align: center; color: #666; font-size: 11px; background: #fafafa; margin-top: 8px; margin-bottom: 12px; border-radius: 4px;">Nenhuma evidência fotográfica foi anexada a este processo.</div>';
+          } else {
+            photoGrid.style.display = 'grid';
+            photoGrid.innerHTML = attachedPhotos.map(function (item, idx) {
+              return '<div class="pig-photo-card" data-idx="' + (idx + 1) + '" style="cursor: pointer;">' +
+                '<img class="pig-photo-img" src="' + item.url + '" alt="Evidencia ' + (idx + 1) + '">' +
+                '<div class="pig-photo-caption">' + item.caption + '</div>' +
+                '</div>';
+            }).join('');
+          }
+        }
+
+        // Rodape
+        document.getElementById('laudo-analyst-name').textContent = w.technical_analyst_name || 'Engenharia de Qualidade BorgWarner';
+      }
+
+      // Se há um ID na URL, carrega automaticamente
+      if (initialId) {
+        quickInput.value = initialId;
+        loadLaudo(initialId);
+      } else {
+        lookupView.style.display = 'block';
+        laudoSheet.style.display = 'none';
+
+        // Tentar buscar garantias recentes se autenticado
+        const token = localStorage.getItem('bw_token');
+        if (token) {
+          const apiBase = window.location.pathname.startsWith('/garantiabw') ? '/garantiabw' : '';
+          fetch(apiBase + '/api/qualidade/warranties', {
+            headers: { 'Authorization': 'Bearer ' + token }
+          })
+          .then(function (r) { return r.json(); })
+          .then(function (d) {
+            const list = d.warranties || [];
+            if (list.length > 0) {
+              const cont = document.getElementById('recent-warranties-container');
+              const listElem = document.getElementById('recent-warranties-list');
+              cont.style.display = 'block';
+              listElem.innerHTML = '';
+              list.slice(0, 5).forEach(function (item) {
+                const btn = document.createElement('button');
+                btn.className = 'btn btn-secondary';
+                btn.style.width = '100%';
+                btn.style.justifyContent = 'space-between';
+                btn.style.fontSize = '12px';
+                btn.style.padding = '8px 12px';
+                btn.innerHTML = '<span style="font-family: \'JetBrains Mono\'; font-weight: 700;">' + item.protocol + '</span>' +
+                  '<span>' + (item.part_number || '') + ' - ' + (item.warranty_result || item.status) + '</span>';
+                btn.onclick = function () {
+                  loadLaudo(item.id || item.protocol);
+                };
+                listElem.appendChild(btn);
+              });
+            }
+          })
+          .catch(function () {});
+        }
+      }
+    })();
+  </script>
+</body>
+</html>

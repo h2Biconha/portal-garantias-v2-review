@@ -1,0 +1,38 @@
+services:
+  db:
+    image: postgres:16-alpine
+    restart: always
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-borgwarner_garantias}
+      POSTGRES_USER: ${POSTGRES_USER:-bw_app}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Defina POSTGRES_PASSWORD}
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+      - ./server/db/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+  app:
+    profiles: ["runtime-adapter-pending"]
+    build: .
+    restart: always
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:3001:3001"
+    env_file: .env.production
+    environment:
+      PORT: 3001
+      NODE_ENV: production
+      PERSISTENCE_DRIVER: postgres
+      PGSSL: ${PGSSL:-false}
+      DATABASE_URL: ${DATABASE_URL:?Defina DATABASE_URL usando o host db e a senha POSTGRES_PASSWORD}
+      UPLOAD_DIR: /app/server/private_uploads
+    volumes:
+      - uploads_data:/app/server/private_uploads
+volumes:
+  pg_data:
+  uploads_data:

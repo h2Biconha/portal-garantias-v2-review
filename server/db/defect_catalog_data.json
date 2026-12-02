@@ -1,0 +1,1439 @@
+{
+  "claimed": [
+    {
+      "code": "DI",
+      "category": "RECLAMADO",
+      "description": "Defeito não informado no formulário de garantia",
+      "product_line": "TURBOS"
+    },
+    {
+      "code": "OU",
+      "category": "RECLAMADO",
+      "description": "Outros / Defeito não codificado",
+      "product_line": "TURBOS"
+    },
+    {
+      "code": "QE",
+      "category": "RECLAMADO",
+      "description": "Quebra do conjunto eixo-rotor",
+      "product_line": "TURBOS"
+    },
+    {
+      "code": "RU",
+      "category": "RECLAMADO",
+      "description": "Ruído anormal / excessivo",
+      "product_line": "TURBOS"
+    },
+    {
+      "code": "VT",
+      "category": "RECLAMADO",
+      "description": "Vazamento de óleo pela carcaça da turbina",
+      "product_line": "TURBOS"
+    },
+    {
+      "code": "VC",
+      "category": "RECLAMADO",
+      "description": "Vazamento de óleo pela carcaça do compressor",
+      "product_line": "TURBOS"
+    },
+    {
+      "code": "BD",
+      "category": "RECLAMADO",
+      "description": "Baixa pressão / Desempenho reduzido",
+      "product_line": "TURBOS"
+    },
+    {
+      "code": "OS",
+      "category": "RECLAMADO",
+      "description": "Porca do rotor compressor solta",
+      "product_line": "TURBOS"
+    },
+    {
+      "code": "QC",
+      "category": "RECLAMADO",
+      "description": "Quebra do rotor do compressor",
+      "product_line": "TURBOS"
+    },
+    {
+      "code": "AC",
+      "category": "RECLAMADO",
+      "description": "Avaria no rotor do compressor",
+      "product_line": "TURBOS"
+    },
+    {
+      "code": "FR",
+      "category": "RECLAMADO",
+      "description": "Excesso de folga radial",
+      "product_line": "TURBOS"
+    },
+    {
+      "code": "FA",
+      "category": "RECLAMADO",
+      "description": "Excesso de folga axial",
+      "product_line": "TURBOS"
+    },
+    {
+      "code": "VO",
+      "category": "RECLAMADO",
+      "description": "Vazamento de óleo",
+      "product_line": "TURBOS"
+    },
+    {
+      "code": "RT",
+      "category": "RECLAMADO",
+      "description": "Rotores travados",
+      "product_line": "TURBOS"
+    },
+    {
+      "code": "VD",
+      "category": "RECLAMADO",
+      "description": "Vazamento de óleo (Compressor e Turbina)",
+      "product_line": "TURBOS"
+    },
+    {
+      "code": "EF",
+      "category": "RECLAMADO",
+      "description": "Excesso de fumaça",
+      "product_line": "TURBOS"
+    },
+    {
+      "code": "VF",
+      "category": "RECLAMADO",
+      "description": "Vazamento de gases",
+      "product_line": "TURBOS"
+    },
+    {
+      "code": "AT",
+      "category": "RECLAMADO",
+      "description": "Defeito no Atuador / Válvula WG",
+      "product_line": "TURBOS"
+    },
+    {
+      "code": "TI",
+      "category": "RECLAMADO",
+      "description": "Trinca da carcaça da turbina",
+      "product_line": "TURBOS"
+    },
+    {
+      "code": "RL",
+      "category": "RECLAMADO",
+      "description": "Embreagem rodando livremente",
+      "product_line": "THERMAL"
+    },
+    {
+      "code": "EM",
+      "category": "RECLAMADO",
+      "description": "Embreagem esquentando muito",
+      "product_line": "THERMAL"
+    },
+    {
+      "code": "AC",
+      "category": "RECLAMADO",
+      "description": "Embreagem acoplada com temperatura baixa",
+      "product_line": "THERMAL"
+    },
+    {
+      "code": "NA",
+      "category": "RECLAMADO",
+      "description": "Embreagem não acopla",
+      "product_line": "THERMAL"
+    },
+    {
+      "code": "NI",
+      "category": "RECLAMADO",
+      "description": "Falha não Informada",
+      "product_line": "THERMAL"
+    },
+    {
+      "code": "BD",
+      "category": "RECLAMADO",
+      "description": "Baixa pressão / Baixo desempenho",
+      "product_line": "THERMAL"
+    },
+    {
+      "code": "TV",
+      "category": "RECLAMADO",
+      "description": "Embreagem está travando",
+      "product_line": "THERMAL"
+    },
+    {
+      "code": "OU",
+      "category": "RECLAMADO",
+      "description": "Não codificado",
+      "product_line": "THERMAL"
+    },
+    {
+      "code": "NV",
+      "category": "RECLAMADO",
+      "description": "Não Ventila",
+      "product_line": "THERMAL"
+    },
+    {
+      "code": "TR",
+      "category": "RECLAMADO",
+      "description": "Trinca no ventilador",
+      "product_line": "THERMAL"
+    },
+    {
+      "code": "ND",
+      "category": "RECLAMADO",
+      "description": "Não desacopla",
+      "product_line": "THERMAL"
+    },
+    {
+      "code": "MU",
+      "category": "RECLAMADO",
+      "description": "Mau uso",
+      "product_line": "THERMAL"
+    },
+    {
+      "code": "NF",
+      "category": "RECLAMADO",
+      "description": "Não funciona",
+      "product_line": "THERMAL"
+    }
+  ],
+  "thermal": [
+    {
+      "code": "SD",
+      "category": "DIAGNOSTICO",
+      "product_line": "THERMAL",
+      "description": "Nenhuma falha identificada. Desempenho conforme especificação / Embreagem sem defeito",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "SD",
+          "title": "SD — Embreagem sem defeito / Conforme especificação",
+          "text": "• Análise visual\nNão foram identificados sinais de impactos, violação ou quaisquer outras irregularidades que possam indicar falhas decorrentes de manuseio inadequado ou montagem incorreta da embreagem.\n• Teste de performance na sala de testes BorgWarner.\nNa avaliação de desempenho da embreagem viscosa, os resultados obtidos estão em conformidade com os parâmetros de especificação do produto.\nEm situações como essa, a falha geralmente está relacionada a fatores externos do veículo, que podem ocorrer de forma isolada ou combinada. Esses fatores incluem: sistema de arrefecimento do veículo em mau estado, vazamento de fluido de arrefecimento, falta de manutenção preventiva e regular do motor, especialmente do radiador, bomba d'água, termostato, conexões elétricas e medidor de temperatura."
+        }
+      ]
+    },
+    {
+      "code": "VS",
+      "category": "DIAGNOSTICO",
+      "product_line": "THERMAL",
+      "description": "Vazamento de Silicone",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "VS",
+          "title": "VS — Vazamento de Silicone",
+          "text": "Foi identificado um vazamento de silicone na embreagem viscosa. As possíveis causas incluem atrito com componentes periféricos ou outros objetos, falhas devido a manuseio inadequado, desgaste excessivo dos componentes internos da embreagem viscosa ou problemas na instalação. Esses fatores podem resultar em falha de arrefecimento e/ou redução do desempenho."
+        }
+      ]
+    },
+    {
+      "code": "ET",
+      "category": "DIAGNOSTICO",
+      "product_line": "THERMAL",
+      "description": "Eixo travado e/ou com movimento limitado / Eixo Travado",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "ET",
+          "title": "ET — Eixo travado e/ou com movimento limitado",
+          "text": "Foi constatado que o eixo da embreagem viscosa está travado e/ou com movimento limitado. As possíveis causas incluem atrito, especialmente da hélice, com componentes periféricos ou outros objetos, o que pode causar desgaste excessivo dos componentes internos da embreagem viscosa. Além disso, batimento excessivo da contra-peça (virabrequim/polia) ou falhas devido a manuseio inadequado também podem ser fatores contribuintes. Esses problemas podem resultar em falhas no sistema de arrefecimento, ruído excessivo ou desempenho reduzido."
+        }
+      ]
+    },
+    {
+      "code": "MN",
+      "category": "DIAGNOSTICO",
+      "product_line": "THERMAL",
+      "description": "Produto comercializado no OEM, fornecido diretamente para a montadora / Peça de Montadora (OEM)",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "MN",
+          "title": "MN — Produto OEM fornecido para montadora",
+          "text": "Foi constatado que o produto em questão não foi um item comercializado no mercado de reposição (Aftermarket) da BorgWarner. Trata-se de um produto comercializado no OEM, fornecido diretamente para a montadora do veículo. Nestes casos, a solicitação de garantia e o encaminhamento da peça devem ser direcionados ao respectivo concessionário."
+        }
+      ]
+    },
+    {
+      "code": "OF",
+      "category": "DIAGNOSTICO",
+      "product_line": "THERMAL",
+      "description": "Outros Fabricantes. Produto não pertence à BorgWarner / Outro Fabricante",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "OF",
+          "title": "OF — Outro Fabricante não pertencente à BorgWarner",
+          "text": "Foi verificado que o produto em questão não é comercializado pela BorgWarner, mas sim por outro fabricante. Portanto, a solicitação de garantia e o encaminhamento da peça devem ser direcionados ao fabricante responsável."
+        }
+      ]
+    },
+    {
+      "code": "MT",
+      "category": "DIAGNOSTICO",
+      "product_line": "THERMAL",
+      "description": "Montagem inadequada / Falha de montagem (Fábrica)",
+      "result_suggestion": "PROCEDENTE",
+      "items": [
+        {
+          "item": "MT",
+          "title": "MT — Falha de montagem de fábrica (Procedente)",
+          "text": "Foi constatado que o produto apresenta evidências de montagem inadequada e/ou falha de montagem na fábrica. Essas condições podem resultar em desempenho fora dos parâmetros de especificação do produto."
+        }
+      ]
+    },
+    {
+      "code": "DS",
+      "category": "DIAGNOSTICO",
+      "product_line": "THERMAL",
+      "description": "Espiral Danificada / Avaria na espiral",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "DS",
+          "title": "DS — Espiral Danificada / Avaria na espiral",
+          "text": "Foi constatado que a espiral da embreagem viscosa apresenta deformidades, avarias ou até mesmo a ausência da espiral termostática, componente responsável pela liberação do silicone que permite o acoplamento da hélice. As possíveis causas incluem atrito com periféricos ou outros objetos, além de problemas na instalação. Podem resultar em falha no sistema de arrefecimento, desempenho reduzido, ruído excessivo e alto consumo de combustível."
+        }
+      ]
+    },
+    {
+      "code": "EL",
+      "category": "DIAGNOSTICO",
+      "product_line": "THERMAL",
+      "description": "Eixo rotacionando livremente / Eixo Livre",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "EL",
+          "title": "EL — Eixo rotacionando livremente",
+          "text": "Foi constatado que o eixo da embreagem viscosa está rodando livremente. As possíveis causas incluem vazamento de silicone, eixo quebrado ou cisalhado, ou desgaste excessivo dos componentes internos da embreagem viscosa. Esses danos podem ser causados por atrito com periféricos ou outros objetos, problemas na instalação ou batimento excessivo da contra-peça (virabrequim/polia). Podem resultar em falha no sistema de arrefecimento ou desempenho reduzido."
+        }
+      ]
+    },
+    {
+      "code": "EQ",
+      "category": "DIAGNOSTICO",
+      "product_line": "THERMAL",
+      "description": "Eixo quebrado/cisalhado / Eixo quebrado",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "EQ",
+          "title": "EQ — Eixo quebrado / cisalhado",
+          "text": "Foi constatado que o eixo da embreagem viscosa está quebrado/cisalhado. As possíveis causas incluem atrito com periféricos ou outros objetos, problemas na instalação ou batimento excessivo da contra-peça (virabrequim/polia). Podem resultar em falha de arrefecimento, desempenho reduzido, ruído excessivo, travamento do eixo e da embreagem viscosa, e até a quebra da embreagem viscosa."
+        }
+      ]
+    },
+    {
+      "code": "RD",
+      "category": "DIAGNOSTICO",
+      "product_line": "THERMAL",
+      "description": "Rosca do eixo danificada",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "RD",
+          "title": "RD — Rosca do eixo danificada",
+          "text": "Foi constatado que a rosca do eixo da embreagem viscosa está danificada. As possíveis causas incluem atrito com periféricos ou outros objetos, problemas na instalação ou batimento excessivo da contra-peça (virabrequim/polia). Podem resultar em falha no sistema de arrefecimento ou desempenho reduzido."
+        }
+      ]
+    },
+    {
+      "code": "ES",
+      "category": "DIAGNOSTICO",
+      "product_line": "THERMAL",
+      "description": "Espiral com excesso de sujeira, poeira, detritos e/ou contaminantes / Espiral com sujeira ou obstrução",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "ES (01)",
+          "title": "ES (01) — Espiral com excesso de sujeira, poeira e detritos",
+          "text": "Foi constatado que a espiral termostática da embreagem viscosa apresenta excesso de sujeira, poeira, detritos e/ou contaminantes. Esse componente é responsável pela liberação do silicone que permite o acoplamento da hélice. As possíveis causas incluem a operação do veículo em ambientes muito empoeirados ou sujos, bem como a falta de manutenção regular, como limpeza e inspeção. Esses fatores podem resultar em funcionamento inadequado, falha de arrefecimento, desempenho reduzido e ruído excessivo."
+        },
+        {
+          "item": "ES (02)",
+          "title": "ES (02) — Espiral termostática com sujeira excessiva / Falha de aquecimento",
+          "text": "A espiral termostática da embreagem viscosa apresenta sujeira excessiva. A espiral é o elemento que controla o acoplamento da embreagem e a sujeira pode impedir que a espiral receba a temperatura ideal que o motor se econtra, impedindo o seu funcionamento adequado e acoplamento. Causando mal funcionamento e aquecimento do motor."
+        }
+      ]
+    },
+    {
+      "code": "CD",
+      "category": "DIAGNOSTICO",
+      "product_line": "THERMAL",
+      "description": "Cabo e/ou conector elétrico danificado",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "CD",
+          "title": "CD — Cabo e/ou conector elétrico danificado",
+          "text": "Foi constatado que o cabo e/ou conector elétrico da embreagem viscosa está danificado. Não foi evidenciado agarramento no atuador ou travamento da embreagem que justifique a avaria do cabo do atuador. As possíveis causas incluem atrito com periféricos ou outros objetos, além de problemas na instalação. Podem resultar em falha no sistema de arrefecimento, ruído excessivo ou desempenho reduzido."
+        }
+      ]
+    },
+    {
+      "code": "PI",
+      "category": "DIAGNOSTICO",
+      "product_line": "THERMAL",
+      "description": "A embreagem viscosa apresenta danos causados por agente externo / Quebra de aletas",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "PI",
+          "title": "PI — Danos por agente externo / Quebra de aletas e estrutura",
+          "text": "A embreagem viscosa apresenta danos causados por agente externo. Quebras de aletas e ruptura da estrutura da embreagem ocorre devido a fortes impactos recebidos por esta. Possível queda ou impacto sofrido ocasionou sua falha impedindo o correto funcionamento."
+        }
+      ]
+    },
+    {
+      "code": "PI2",
+      "category": "DIAGNOSTICO",
+      "product_line": "THERMAL",
+      "description": "Danos severos decorrentes de agente externo / Ausência de tampa e espiral bimetálica",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "PI2",
+          "title": "PI2 — Danos severos por agente externo / Ausência de componentes",
+          "text": "Não foi possível realizar o teste de desempenho da embreagem viscosa, pois a peça recebida para análise apresenta danos severos decorrentes de agente externo. Durante a inspeção, foi constatado que o reservatório de silicone encontra-se danificado, evidenciando ruptura estrutural compatível por impactos mecânicos. Esse tipo de dano é característico de ocorrência externa ao produto, podendo ser causado por queda, choque durante manuseio, transporte ou impacto em operação, condições que comprometem seu funcionamento normal. Adicionalmente, verificou-se que a tampa do reservatório de silicone não acompanhou a peça enviada para análise. Nesta tampa estão localizados componentes essenciais para identificação e avaliação do produto, incluindo a gravação de identificação e a espiral bimetálica responsável pelo acionamento e controle operacional da embreagem viscosa.\nA ausência desses componentes inviabiliza a correta verificação completa das características originais do produto, impossibilitando uma avaliação técnica conclusiva.\nDessa forma, considerando os danos causados por agente externo e a ausência de componentes fundamentais para a análise técnica, a solicitação de garantia é considerada improcedente"
+        }
+      ]
+    },
+    {
+      "code": "PL",
+      "category": "DIAGNOSTICO",
+      "product_line": "THERMAL",
+      "description": "Procedimento de Instalação e Primeiro Ciclo",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "PL",
+          "title": "PL — Inobservância do procedimento de primeiro ciclo de funcionamento",
+          "text": "Toda embreagem viscosa ao ser instalada no veículo, deve ter o primeiro ciclo para um bom funcionamento. 2. O ciclo consiste em deixar o veículo em marcha lenta até a temperatura subir para que haja o acoplamento (Liberação do silicone). 3. O espiral que se encontra na parte inferior da embreagem não pode ter qualquer contato, pois pode afetar a regulagem e assim o funcionamento acaba sendo prejudicado. 4. A temperatura de acoplamento da embreagem está disposta na tabela de resultados."
+        }
+      ]
+    },
+    {
+      "code": "OU",
+      "category": "DIAGNOSTICO",
+      "product_line": "THERMAL",
+      "description": "Presença de parte do eixo de acoplamento / Impossibilidade de teste",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "OU",
+          "title": "OU — Impossibilidade de teste / Eixo acoplamento danificado",
+          "text": "Não foi possível realizar o teste de desempenho na embreagem viscosa devido a presença de parte do eixo de acoplamento do motor com a embreagem. Este tem como possível causas impactos ou travamentos do conjunto embreagem-ventilador. O que impossibilita o teste e invalida a solicitação de garantia."
+        }
+      ]
+    }
+  ],
+  "turbo": [
+    {
+      "code": "FG",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Fadiga do rotor (Compressor ou turbina)",
+      "cause": "Fadiga do rotor (Compressor ou turbina)",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "FG",
+          "title": "FG — Fadiga do rotor (Compressor ou turbina)",
+          "text": "Fadiga do rotor (Compressor ou turbina). O rotor do turbocompressor apresenta trincas e fraturas decorrentes de fadiga por ciclos térmicos ou mecânicos severos de trabalho fora dos limites nominais."
+        }
+      ]
+    },
+    {
+      "code": "MT",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Marcas e sinais de falha na instalação do turbo no veículo / Montagem deficiente",
+      "cause": "Montagem deficiente",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "MT (01)",
+          "title": "MT (01) — Instalação inadequada / Montagem deficiente no veículo",
+          "text": "Após a análise detalhada do turbocompressor, foram evidenciadas marcas e sinais de que a instalação do turbo no veículo foi feita de maneira inadequada. Isso pode causar vários problemas, incluindo desgaste excessivo dos componentes, vazamento de óleo ou ar, desempenho reduzido e até mesmo a quebra do turbo. As possíveis causas incluem acoplamento incorreto, parafusos e fixadores não apertados corretamente, que podem levar a vibrações e falhas, alinhamento incorreto, presença de resíduos e contaminantes, e falta de lubrificação."
+        }
+      ]
+    },
+    {
+      "code": "LD",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Marcas de superaquecimento e desgaste dos componentes / Lubrificação deficiente",
+      "cause": "Lubrificação deficiente",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "LD (01)",
+          "title": "LD (01) — Lubrificação deficiente / Fluxo ineficiente ou obstrução",
+          "text": "Os componentes internos do conjunto rotativo do turbocompressor apresentam marcas de superaquecimento, coloração escura e desgastes excessivos, especialmente na área dos mancais, indicando deficiência de lubrificação. A lubrificação adequada é crucial para evitar atrito e garantir o funcionamento eficiente. Falha na lubrificação pode causar desgaste acelerado nos componentes internos, folgas excessivas, desbalanceamento e até quebra do turbo. Pode ser causada por fluxo de óleo ineficiente ou intermitente, obstrução ou entupimento nos canais de lubrificação, além de causas diversas, e podem ocorrer de forma isolada ou combinada."
+        },
+        {
+          "item": "LD (02)",
+          "title": "LD (02) — Ruptura de película lubrificante / Atrito direto",
+          "text": "Eixo-rotor e o mancal de eixo apresentam coloração escura e desgastes excessivos indicando falha por deficiência de lubrificação do sistema. Ou seja, não houve manutenção da película de lubrificante necessária para evitar o contato entre os componentes, permitindo que houvesse atrito direto, desgastando-os prematuramente, causando folgas radial e axial, desbalanceando o conjunto eixo-rotor, danificando os componentes de vedação e causando o vazamento de óleo. Comprometendo assim o funcionamento do truboalimentador."
+        },
+        {
+          "item": "LD (03)",
+          "title": "LD (03) — Baixa pressão na linha ou obstrução de tubulação",
+          "text": "O eixo-rotor e mancal de eixo do turbo apresentam coloração escura e desgastes excessivos indicando deficiência de lubrificação do sistema. Houve falha do sistema de lubrificação causado por eventuais obstruções na tubulação ou baixa pressão na linha, o que permite que eixo e mancais entrem contato direto, provocando superaquecimento da área, desgastes excessivos, aumento das folgas permitidas, vazamentos de óleo, baixo desempenho, desbalanceando o conjunto, levando o turboalimentador à quebra."
+        },
+        {
+          "item": "LD (04)",
+          "title": "LD (04) — Ruído e folgas axiais por ausência de óleo",
+          "text": "O ruído relatado é decorrente do desbalanceamento do conjunto eixo-rotor, originado por deficiência na lubrificação do turbo. Especificamente, houve falha na manutenção da película lubrificante essencial para evitar o contato direto entre os componentes internos. Essa ausência de lubrificação resultou em atrito direto entre o mancal e o eixo, causando desgastes prematuros e aumento das folgas radial e axial. Como consequência, o conjunto eixo-rotor ficou desbalanceado, promovendo colisões com as carcaças e comprometendo o funcionamento do equipamento. Tal situação é confirmada pelas colorações escuras e pelos desgastes excessivos observados nos componentes analisados."
+        }
+      ]
+    },
+    {
+      "code": "OU",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Outros / Defeito não codificado",
+      "cause": "Outros fatores operacionais externos",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "OU (01)",
+          "title": "OU (01) — Retorno de óleo obstruído / Pressurização do cárter",
+          "text": "Os componentes do turboalimentador não apresentam irregularidades causadoras do vazamento de óleo. O vazamento de óleo pela turbina é causado por: Tubulação de retorno de óleo obstruída, amassada ou danificada; Excesso de contra-pressão do cárter, por restrição do respiro do motor; Anéis de pistão do motor e/ou camisas desgastadas ou riscadas. Filtro de ar ou entrada de ar para o turbo obstruídos; Silencioso ou tubo de escape obstruídos; Vazamento de gás entre bloco do motor e coletor; Obstrução ou dano no tubo de retorno de óleo do turbo ou no respiro do cárter."
+        },
+        {
+          "item": "OU (02)",
+          "title": "OU (02) — Vazamento de óleo bilateral por restrição no cárter",
+          "text": "Os componentes do turboalimentador não apresentam irregularidades causadoras do vazamento de óleo. Vazamento de óleo pelos dois lados são causados por: Tubulação de retorno de óleo obstruída, amassada ou danificada; Excesso de contra-pressão do cárter, por restrição do respiro do motor; Anéis de pistão do motor e/ou camisas desgastadas ou riscadas. Filtro de ar ou entrada de ar para o turbo obstruídos; Silencioso ou tubo de escape obstruídos; Vazamento de gás entre bloco do motor e coletor; Obstrução ou dano no tubo de retorno de óleo do turbo ou no respiro do cárter."
+        },
+        {
+          "item": "OU (03)",
+          "title": "OU (03) — Travamento de eixo por borra/depósitos de óleo no compressor",
+          "text": "O travamento do eixo foi causado pelo vazamento de óleo na base do rotor do compressor. O óleo formou depósitos que impedem o livre funcionamento do eixo. Este vazamento tem como possíveis causas raiz: Filtro de ar ou entrada de ar para o turbo obstruídos; Silencioso ou tubo de escape obstruídos; Vazamento de gás entre bloco do motor e coletor; Obstrução ou dano no tubo de retorno de óleo do turbo ou no respiro do cárter."
+        },
+        {
+          "item": "OU (04)",
+          "title": "OU (04) — Componentes íntegros / Causa externa no escape ou motor",
+          "text": "Os componentes do turboalimentador não apresentam qualquer irregularidades ou avarias que possam prejudicar o funcionamento ou provocar o vazamento de óleo identificado. Este, tem como possíveis causas raiz: Filtro de ar ou entrada de ar para o turbo obstruídos; Silencioso ou tubo de escape obstruídos; Vazamento de gás entre bloco do motor e coletor; Obstrução ou dano no tubo de retorno de óleo do turbo ou no respiro do cárter."
+        },
+        {
+          "item": "OU (05)",
+          "title": "OU (05) — Fuga de gases de escape forçando sistema de vedação",
+          "text": "O vazamento de óleo pela parte da turbina é decorrente da fuga dos gases de escape. Evidenciado pela fuligem encontrada na carcaça central e do compressor do turbo. Com o vazamento de gases, há o desbalanceamento das pressões internas do turbo, o que força o sistema de vedação interno, provocando o vazamento de óleo."
+        },
+        {
+          "item": "OU (06)",
+          "title": "OU (06) — Vazamento de gases entre coletor e turbo",
+          "text": "Sinais de fuligem na carcaça da turbina indicando vazamento de gases entre o coletor de escape e o turbo. O que leva a perca de potência, baixo desempenho e vazamentos de óleo pelo turbo."
+        },
+        {
+          "item": "OU (07)",
+          "title": "OU (07) — Vazamento de gases entre turbo e freio-motor / Overspeed",
+          "text": "A fuligem encontrada na carcaça central e carcaça do compressor do turbo indica vazamentos de gases de escape entre o turbo e o coletor de escape, ou entre o turbo e o freio-motor. Com a fuga de gases, o eixo rotor do turbo entra em overspeed, que é um estado de rotação acima do permitdo, vindo a ocasionar desgastes prematuros e quebra dos componentes."
+        },
+        {
+          "item": "OU (08)",
+          "title": "OU (08) — Vibração externa do escape afrouxando fixação do prato",
+          "text": "A quebra do rotor do compressor ocorreu em decorrência do travamento do mesmo, causado por falha estrutural no conjunto de fixação do prato à carcaça do compressor. Durante a análise, constatou-se que os parafusos de fixação do prato estavam soltos. Quebras nesses parafusos, bem como seu afrouxamento, são geralmente atribuídas ao excesso de vibração no conjunto do turboalimentador — condição comumente provocada por deficiência na fixação ou suporte inadequado do sistema de escape. A vibração excessiva leva à perda de torque nos elementos de fixação, resultando no afrouxamento ou até mesmo na fratura dos parafusos. Isso compromete a vedação entre o prato e a carcaça, provoca distorção do prato e gera vazamento de óleo. Como consequência, o rotor pode entrar em contato com a carcaça, ocasionando raspagens, travamento do conjunto eixo-rotor e, por fim, a quebra do eixo."
+        },
+        {
+          "item": "OU (09)",
+          "title": "OU (09) — Coloração azulada por contaminação com líquido de arrefecimento",
+          "text": "A carcaça da turbina, assim como o rotor, apresentam coloração azulada atípica, indicativa de contaminação por material estranho e exposição a altas temperaturas dos gases de escape. A presença dessa contaminação pode ser decorrente de misturas anômalas no combustível ou nos gases de escape. Entretanto, considerando a coloração observada, é provável que a contaminação tenha origem na presença de água aditivada do radiador. Essa condição compromete o funcionamento adequado do turbocompressor, podendo levar a falhas prematuras e redução do desempenho do sistema."
+        },
+        {
+          "item": "OU (10)",
+          "title": "OU (10) — Vazamento de gases no acoplamento / Desbalanceamento interno",
+          "text": "A carcaça da turbina apresenta indícios de vazamentos de gases no acoplamento com o coletor de escape, evidenciado pela fuligem e marcas presente no turbo. Estes vazamentos provocam desbalanceamento de pressões no turbo, ocasionando baixo desempenho e vazamentos de óleo."
+        },
+        {
+          "item": "OU (11)",
+          "title": "OU (11) — Ausência de documentos e formulário de garantia",
+          "text": "Não foram fornecidas as informações necessárias para a realização da análise de garantia. O turbo enviado apresenta-se sem o certificado de garantia, sem o formulário de solicitação de análise e sem a reclamação do cliente. Assim, não há condições para que seja realizada a análise correta."
+        },
+        {
+          "item": "OU (12)",
+          "title": "OU (12) — Ruído por vazamento de ar entre tubulação e intercooler",
+          "text": "O turboalimentador não apresenta defeitos ou avarias causadoras do ruído reclamado. Este, tem como causas os seguintes fatores: Vazamentos de ar entre a tubulação/filtro de ar e o turbo; Vazamentos de ar após o turbo ou entre o intercooler e coletor de admissão. Estes fatores, além de ocasionar ruído excessivo, provocam vazamentos de óleo pelo prato do compressor, conforme foto."
+        }
+      ]
+    },
+    {
+      "code": "SD",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Sem evidências de defeito ou irregularidades / Sem defeito",
+      "cause": "Sem defeito de fabricação",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "SD (01)",
+          "title": "SD (01) — Turbo conforme especificação / Falhas externas no motor",
+          "text": "Após a análise geral dos componentes do turbocompressor, não foram encontradas evidências ou irregularidades que possam prejudicar o funcionamento correto do turboalimentador, causar baixo desempenho ou perda de força no veículo. Em situações como essa, a falha costuma estar relacionada a fatores externos do veículo, que podem ocorrer de forma isolada ou combinada, tais como: filtro de ar ou entrada de ar obstruídos; vazamento de ar entre o turbo e a admissão do motor; vazamento de ar na tampa de válvulas; obstrução do escape antes ou após o turbo; vazamento de gás entre o bloco do motor e o coletor; bomba ou bicos injetores desregulados; anéis de pistão do motor desgastados, etc."
+        },
+        {
+          "item": "SD (02)",
+          "title": "SD (02) — Isenção de irregularidades internas / Baixo rendimento periférico",
+          "text": "Após análise detalhada dos componentes internos e externos, não foram identificadas irregularidades que possam comprometer o desempenho do turboalimentador ou causar perda de potência no veículo. As possíveis causas-raiz para o baixo desempenho ou perda de força no motor incluem: Obstrução do filtro de ar ou da entrada de ar para o turbo; Vazamento de ar entre o turbo e a admissão do motor; Vazamento de ar na tampa de válvulas; Obstrução no sistema de escape, antes ou após o turbo; Vazamento de gases entre o bloco do motor e o coletor; Desregulagem da bomba ou dos bicos injetores; Desgaste dos anéis de pistão do motor; Outros problemas relacionados ao motor."
+        },
+        {
+          "item": "SD (03)",
+          "title": "SD (03) — Isento de defeito de fabricação / Leve avaria por corpo estranho",
+          "text": "Após a análise do turboalimentador não foi encontrado qualquer irregularidade que possa prejudicar seu funcionamento e/ou causar baixo desempenho ou perda de força no veículo. Assim, este encontra-se isento de defeitos de fabricação ou montagem. Há, contudo, leve sinal de avaria em uma das aletas do rotor do compressor, o qual pode ser causado por objetos estranhos que tenham feito contato com o rotor. Este dano pode provocar desbalanceamento do conjunto, permitindo contato direto do rotor com a carcaça e levá-lo a quebra."
+        },
+        {
+          "item": "SD (04)",
+          "title": "SD (04) — Isento de defeito / Falha externa por injeção ou vedação",
+          "text": "Com a análise geral dos componentes internos e externos não foi encontrado qualquer irregularidade que possa prejudicar o desempenho do turboalimentador e/ou causar baixo desempenho ou perda de força no veìculo. Este tem como possíveis causas-raiz: Filtro de ar ou entrada de ar para o turbo obstruídos; Vazamento de ar entre o turbo e admissão do motor; Vazamento de ar na tampa de válvulas; Obstrução do escape antes ou após o turbo. Vazamento de gás entre bloco do motor e coletor; Bomba ou bicos injetores desregulados; Anéis de pistão do motor desgastados; e/ouutros problemas no motor."
+        }
+      ]
+    },
+    {
+      "code": "CA",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Desgastes e/ou deformações nas palhetas do rotor / Corpo estranho na admissão de ar",
+      "cause": "Corpo estranho na admissão de ar",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "CA (01)",
+          "title": "CA (01) — Deformações nas palhetas por impacto de corpo estranho",
+          "text": "O rotor do compressor apresenta desgastes e/ou deformações excessivas nas palhetas, indicando entrada de corpo estranho na admissão de ar. Objetos ou materiais externos que adentram o turbo podem causar desgaste dos componentes internos e rotores, resultando em desbalanceamento do conjunto eixo-rotor. Isso pode levar à colisão do rotor com a carcaça do compressor, causando quebra, vazamentos de óleo e perda de potência."
+        },
+        {
+          "item": "CA (02)",
+          "title": "CA (02) — Quebra da carcaça do compressor decorrente de ingestão externa",
+          "text": "As quebras e avarias observadas na carcaça do compressor são decorrentes da entrada de corpo estranho no sistema de admissão de ar do turboalimentador. A presença desse corpo estranho causou desbalanceamento do conjunto rotativo, resultando em contato entre o rotor e a carcaça, o que levou à degradação progressiva e posterior fratura dos componentes afetados."
+        },
+        {
+          "item": "CA (03)",
+          "title": "CA (03) — Soltura de porca reversa por impacto de corpo estranho",
+          "text": "A porca de fixação do rotor do compressor soltou-se em decorrência da entrada de corpo estranho no sistema de admissão de ar do turboalimentador. Ressalta-se que essa porca possui rosca com sentido inverso ao giro do rotor, justamente para garantir o travamento durante o funcionamento normal do conjunto e evitar sua liberação. As evidências fotográficas demonstram que o rotor do compressor foi completamente danificado devido ao impacto com objetos ou partículas estranhas que ingressaram no turbo, ocasionando fraturas nos componentes, redução significativa do desempenho, perda de potência do motor e ocorrência de vazamentos de óleo. Trata-se, portanto, de uma falha provocada por fatores externos ao turboalimentador, não sendo caracterizada como vício de fabricação ou erro de montagem."
+        },
+        {
+          "item": "CA (04)",
+          "title": "CA (04) — Aspiração de impurezas abrasivas na carcaça do compressor",
+          "text": "Durante a inspeção visual externa, foram observados sinais evidentes de aspiração de impurezas na superfície da carcaça do compressor, caracterizados por depósitos e partículas aderidas. Além disso, verificaram-se marcas e desgastes superficiais no rotor, indicando possível contato com contaminantes ou materiais abrasivos. Também foram constatadas marcas no corpo do compressor, sugerindo influência direta dessas impurezas no funcionamento e integridade dos componentes internos."
+        }
+      ]
+    },
+    {
+      "code": "LC",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Desgaste excessivo dos componentes do conjunto rotativo / Lubrificante contaminado",
+      "cause": "Lubrificante contaminado",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "LC (01)",
+          "title": "LC (01) — Contaminação por partículas duras e abrasivas",
+          "text": "Os componentes internos do conjunto rotativo do turbocompressor apresentam desgaste excessivo indicando contaminação do óleo lubrificante por partículas duras e/ou abrasivas. A lubrificação adequada é crucial para evitar atrito e garantir o funcionamento eficiente. A contaminação pode causar desgaste acelerado, folgas excessivas, desbalanceamento e até quebra do turbo. Pode ser causada por uma ou mais das seguintes situações: uso de óleo ou filtro inadequado, intervalos de troca não observados e desgaste de outros componentes do motor, como anéis de pistão, que liberam resíduos no óleo."
+        },
+        {
+          "item": "LC (02)",
+          "title": "LC (02) — Ranhuras e desgaste abrasivo em eixos e mancais",
+          "text": "Eixos e mancais de eixo apresentam ranhuras e/ou desgaste excessivo indícando contaminação do óleo lubrificante por partículas duras e/ou abrasivas; Estas partículas entram em contato com eixos e mancais, causando desgastes excessivos, provocando aumento das folgas radial e axial, desbalanceamento do conjunto, contato direto dos rotores com as carcaça, vazamentos de óleo, baixo desempenho, levando o turbo à quebra."
+        },
+        {
+          "item": "LC (03)",
+          "title": "LC (03) — Lubrificante degradado e combustível de má qualidade",
+          "text": "O Turbocompressor com contaminação no lubrificante e má qualidade do combustível, percebe-se pelos sinais oxidação nas carcaças e coloração escura no mancal. Tal problema ocasiona o desbalanceamento do conjunto eixo rotor, desgaste dos mancais, vazamento de óleo, perda de potência."
+        }
+      ]
+    },
+    {
+      "code": "TG",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Produto fora do prazo de garantia / Turbo fora do prazo de garantia",
+      "cause": "Turbo fora do prazo de garantia",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "TG (01)",
+          "title": "TG (01) — Prazo de garantia expirado (12 meses a partir da NF)",
+          "text": "Produto fora do prazo de garantia. A BorgWarner garante este produto por 12 (doze) meses a partir da data de venda indicada na nota fiscal, quando adquirido através de um distribuidor autorizado. Esta garantia inclui 3 (três) meses de garantia legal, conforme o Código de Defesa do Consumidor, e 9 (nove) meses de garantia contratual subsequente, sem possibilidade de prorrogação. A garantia é válida independentemente da quilometragem ou horas trabalhadas."
+        },
+        {
+          "item": "TG (02)",
+          "title": "TG (02) — Garantia expirada conforme data de venda ao consumidor",
+          "text": "De acordo com a nota fiscal de venda ao cliente, a garantia do turboalimentador expirou anteriormente à solicitação."
+        }
+      ]
+    },
+    {
+      "code": "FS",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Excesso de sujeira, fuligem, poeira, detritos na carcaça e no rotor do compressor / Filtro de ar sujo ou obstruído",
+      "cause": "Filtro de ar sujo ou obstruído",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "FS (01)",
+          "title": "FS (01) — Sujidade excessiva na carcaça e rotor por restrição de filtro",
+          "text": "Foi constatado um excesso de sujidade, fuligem, poeira, detritos e/ou contaminantes na carcaça e no rotor do compressor. As possíveis causas incluem um filtro de ar sujo ou obstruído, que limita a entrada de ar no compressor e prejudica a qualidade do ar admitido, contaminando-o com partículas prejudiciais ao motor. Esses problemas podem resultar em fluxo de ar insuficiente, perda de potência, baixo desempenho, vazamentos de óleo, aumento da temperatura dos gases de escape e do óleo lubrificante, desgaste dos mancais e do eixo, além de desbalanceamento do conjunto eixo-rotor."
+        },
+        {
+          "item": "FS (02)",
+          "title": "FS (02) — Restrição de ar causando excesso de rotação e vazamento de óleo",
+          "text": "O rotor do compressor apresenta indícios de sujeira nas palhetas, indicando filtro de ar sujo, desgastado ou obstruído. Esse problema causa restrição na entrada de ar, podendo resultar em excesso de rotação, desbalanceamento do conjunto eixo-rotor, desgaste do mancal de encosto, vazamento de óleo e perda de potência."
+        },
+        {
+          "item": "FS (03)",
+          "title": "FS (03) — Integridade mecânica preservada / Falha no elemento filtrante",
+          "text": "O turboalimentador não apresenta folga excessiva nos mancais nem evidência de contato entre os rotores e as carcaças. As condições dos componentes internos indicam integridade dimensional e ausência de danos mecânicos. O baixo desempenho reportado é decorrente de falhas no sistema de admissão de ar, especificamente no elemento filtrante ou na tubulação de ar. As imagens anexadas evidenciam acúmulo de partículas sólidas (poeira e fuligem) na carcaça do compressor, no rotor e no prato, caracterizando insuficiência na filtragem do ar admitido. Esse tipo de contaminação compromete a qualidade do ar que chega ao motor, ocasionando restrição ao fluxo de ar, redução de potência, queda no rendimento volumétrico, vazamentos de óleo, elevação da temperatura dos gases de escape e aumento da temperatura do óleo lubrificante."
+        },
+        {
+          "item": "FS (04)",
+          "title": "FS (04) — Estrangulamento da admissão provocando desequilíbrio e vazamento",
+          "text": "Vazamentos de óleo pelo compressor causado por insuficiència ou estrangulamento da admissão de ar no turbo. É provocado por: filtro de ar sujo ou obstruído, tubulação de admissão de ar com problemas e/ou vazamentos de ar no sistema, antes ou após o turbo. Estes fatores provocam desquilibrios de pressões no turbo, levando ao vazamento de óleo. Além de tornar a mistura com o combustível pobre, aumentando a temperatura dos gases de escape, evidenciado pela colotação avermelhada da carcaça da turbina."
+        }
+      ]
+    },
+    {
+      "code": "LI",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Marcas de superaquecimento e desgaste dos componentes / Lubrificação inicial deficiente",
+      "cause": "Lubrificação inicial deficiente",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "LI (01)",
+          "title": "LI (01) — Lubrificação inicial deficiente nos instantes de partida",
+          "text": "Os componentes internos do conjunto rotativo do turbocompressor apresentam marcas de superaquecimento, coloração escura e desgastes excessivos, especialmente na área dos mancais, indicando lubrificação inicial deficiente. A lubrificação adequada nos instantes iniciais de funcionamento do turbocompressor é crucial para evitar atrito e garantir o funcionamento eficiente. Falha na lubrificação inicial pode causar desgaste acelerado, folgas excessivas, desbalanceamento e até quebra do turbo."
+        },
+        {
+          "item": "LI (02)",
+          "title": "LI (02) — Desgaste no colar e ombro de encosto por partida a seco",
+          "text": "Observa-se coloração escura nas extremidades do corpo, especialmente na região do ombro de encosto da arruela do colar, além de desgaste nos mancais e marcas no corpo do eixo. Esses danos são consequência de lubrificação inicial deficiente. O desgaste excessivo dos mancais ocasiona aumento da folga axial, resultando no desbalanceamento do conjunto eixo-rotor. Como consequência, podem ocorrer vazamento de óleo, raspagem do eixo e do rotor nas carcaças, além da possível ruptura do conjunto."
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Sinais de desgaste excessivo dos componentes / Instalação incorreta",
+      "cause": "Instalação incorreta",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "IN (01)",
+          "title": "IN (01) — Acoplamento incorreto e aperto excessivo na cinta",
+          "text": "O bocal da saída de ar da carcaça do compressor apresenta sinais de desgaste excessivo, possivelmente causados por problemas na instalação do turbo no veículo, como o acoplamento incorreto do flange com a carcaça, o acoplamento inadequado da tubulação de ar e o excesso de pressão aplicada à cinta de fixação. Esse desgaste pode causar fugas de ar na carcaça do compressor, provocando desequilíbrios de pressão e esforços excessivos nos componentes internos do turbocompressor, resultando em vazamento de óleo, perda de potência e até a quebra do rotor da turbina devido ao funcionamento em rotações acima do permitido."
+        },
+        {
+          "item": "IN (02)",
+          "title": "IN (02) — Desgaste no bocal de saída por pressão indevida",
+          "text": "O bocal da saída de ar da carcaça do compressor apresenta sinais de desgaste excessivo, possivelmente causados por problemas na instalação do turbo no veículo, como o acoplamento incorreto do flange com a carcaça e o excesso de pressão aplicada à cinta de fixação. Esse desgaste pode causar fugas de ar na carcaça do compressor, provocando desequilíbrios de pressão e esforços excessivos nos componentes internos do turbocompressor, resultando em vazamento de óleo, perda de potência e até a quebra do rotor da turbina devido ao funcionamento em rotações acima do permitido."
+        },
+        {
+          "item": "IN (03)",
+          "title": "IN (03) — Parafusos do prato soltos por tubulação tensionada",
+          "text": "Os parafusos do prato do compressor estão soltos, provocados por montagem irregular e/ou forçada da tubulação de ar no turbo. O alinhamento inadequado deste componente com o turboalimentador tensiona a carcaça do compressor forçando os parafusos do prato, e aliado à vibrações do motor provocam a sua soltura e permitem a passagem de óleo lubrificante, como visto nas fotos."
+        },
+        {
+          "item": "IN (04)",
+          "title": "IN (04) — Fuga de gases no coletor e vedante/silicone inadequado",
+          "text": "O turboalimentador apresenta diversos indícios de problemas relacionados à sua instalação. É possível constatar vazamentos de gases tanto na região de acoplamento com o coletor de escape quanto na saída para o sistema de escapamento conforme imagens. Esses vazamentos geram um desbalanceamento das pressões no interior do turbo, o que pode resultar em vazamento de óleo pela turbina. Adicionalmente, observou-se a aplicação de silicone na carcaça do compressor, o que configura um procedimento inadequado. O uso de selantes como silicone pode contaminar e obstruir os canais internos do turboalimentador, comprometendo severamente seu desempenho e confiabilidade."
+        },
+        {
+          "item": "IN (05)",
+          "title": "IN (05) — Má fixação da tubulação do intercooler gerando quebra do bocal",
+          "text": "O bocal da saída de ar da carcaça do compressor apresenta desgastes excessivos e/ou quebras decorrentes de mau acoplamento, instalação incorreta e má fixação da tubulação de ar do turbo ao intercooler. O acoplamento incorreto, aliado à má fixação da tubulação, provoca tensões e vibrações excessivas no bocal do compressor, ocasionando sua fragilização/ trincas e quebras."
+        },
+        {
+          "item": "IN (06)",
+          "title": "IN (06) — Parafusos incompatíveis forçando flange de óleo",
+          "text": "Quebra da flange da entrada de óleo do turbo causado por instalação incorreta. Utilização de parafusos incompatíveis e/ou não especificados, forçam os alojamentos levando a flange à quebra."
+        },
+        {
+          "item": "IN (07)",
+          "title": "IN (07) — Silicone na saída de ar gerando deformação e overspeed",
+          "text": "Utilização de material estranho, como silicone, ou outros vedantes na saída de ar não é recomendado pelo fabricante. Pois, prejudica a vedação do acoplamento da carcaça do compressor com o coletor de admissão. A má vedação provoca vazamentos de ar pelo turbo, acarretando em baixo desempenho, vazamentos de óleo e overspeed, estado em que o rotor trabalha em velocidades acima da permitida, provocando deformação nas palhetas, como visto nas fotos."
+        }
+      ]
+    },
+    {
+      "code": "CG",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Desgastes e/ou deformações nas palhetas do rotor / Corpo estranho na admissão de gases",
+      "cause": "Corpo estranho na admissão de gases",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "CG (01)",
+          "title": "CG (01) — Corpo estranho nos gases de escape danificando turbina",
+          "text": "O rotor da turbina apresenta desgastes e/ou deformações excessivas nas palhetas, indicando entrada de corpo estranho na admissão de gases de escape. Objetos ou materiais externos que adentram o turbo podem causar desgaste dos componentes internos e rotores, resultando em desbalanceamento do conjunto eixo-rotor. Isso pode levar à colisão do rotor com as carcaças do compressor e/ou turbina, causando quebra, vazamentos de óleo e perda de potência."
+        },
+        {
+          "item": "CG (02)",
+          "title": "CG (02) — Partículas e depósitos aderidos na voluta da turbina",
+          "text": "O rotor e a carcaça da turbina apresentam contaminação por material estranho. As imagens evidenciam a presença de partículas e depósitos aderidos tanto no rotor quanto na voluta da carcaça da turbina, os quais interferem na livre rotação do eixo. Essa obstrução resulta em baixo desempenho do equipamento, refletindo diretamente na perda de potência e eficiência do turboalimentador."
+        }
+      ]
+    },
+    {
+      "code": "TO",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Marcas de superaquecimento e desgaste dos componentes / Temperatura elevada na Lubrificação",
+      "cause": "Temperatura elevada na Lubrificação",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "TO (01)",
+          "title": "TO (01) — Carbonização e queima de óleo por temperatura excessiva",
+          "text": "Foi evidenciado um excesso de fuligem e carbonização do óleo no turbocompressor. As possíveis causas incluem altas temperaturas do óleo lubrificante, que alteram suas propriedades e comprometem a correta lubrificação dos componentes, falha no sistema de injeção de diesel, mistura ar-combustível com excesso de combustível, intervalos de troca de óleo inadequados e uso de óleo de baixa qualidade. Esses problemas podem resultar em desgaste excessivo do eixo, mancais e componentes de vedação, provocando vazamentos de óleo, desbalanceamento do conjunto, baixo desempenho e quebras."
+        },
+        {
+          "item": "TO (02)",
+          "title": "TO (02) — Formação de verniz no corpo do eixo",
+          "text": "O conjunto eixo-rotor apresenta coloração escura, desgastes excessivos e formação de verniz no corpo do eixo. As possíveis causas incluem altas temperaturas do óleo lubrificante, que alteram suas propriedades e comprometem a correta lubrificação dos componentes. Esses problemas podem resultar em desgaste excessivo dos mancais de eixo, vazamento de óleo, desbalanceamento do conjunto, desempenho reduzido e até mesmo a quebra do turbo."
+        }
+      ]
+    },
+    {
+      "code": "VB",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Quebras na flange de fixação da carcaça central com a carcaça da turbina / Excesso de vibração no sistema",
+      "cause": "Excesso de vibração no sistema / Excesso de vibração no escape (Central)",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "VB (01)",
+          "title": "VB (01) — Quebra de flange por vibração do escapamento",
+          "text": "Foram evidenciadas quebras na flange de fixação da carcaça central com a carcaça da turbina. As possíveis causas incluem excesso de vibração do sistema de escapamento, que fragiliza a flange de acoplamento na carcaça da turbina. Esses problemas podem resultar em danos às vedações internas, deformação do prato, vazamento de gases e óleo, raspagem do rotor na carcaça, além de travamento e quebra do eixo."
+        },
+        {
+          "item": "VB (02)",
+          "title": "VB (02) — Quebra dos alojamentos de parafuso do prato difusor",
+          "text": "Quebras dos alojamentos dos parafusos que prendem o prato do compressor na carcaça central ocasionado por excesso de vibração no sistema de escape e/ou montagem forçada da tubulação de ar na carcaça do compressor. O que transfere tensões ao prato provocando sua quebra. Com isto há distorção do conjunto, raspagem do rotor, desbalanceamento, vazamentos de óleo e baixo desempenho."
+        },
+        {
+          "item": "VB (03)",
+          "title": "VB (03) — Perda de torque nos parafusos do prato por vibração",
+          "text": "Vazamento de óleo pelo compressor foi causado por excesso de vibração do sistema de escape e/ ou montagem forçada da tubulação de ar na carcaça do compressor. Estes fatores provocam perda de torque nos parafusos do prato difusor, causando seu afrouxamento, quebras, distorção do prato e danos aos anéis de pistão, responsáveis pela vedação. Com isto há a passagem de óleo da carcaça central para a carcaça do compressor."
+        },
+        {
+          "item": "VB (04)",
+          "title": "VB (04) — Quebra do bocal de saída por tensão na tubulação",
+          "text": "Quebra do bocal de saída de ar da carcaça de compressor é devido ao excesso de vibração do sistema. A vibração excessiva provoca tensões na tubulação de ar que forçam o bocal do compressor causando sua quebra"
+        },
+        {
+          "item": "VB (05)",
+          "title": "VB (05) — Travamento de eixo por afrouxamento de parafusos",
+          "text": "Travamento do eixo causado por excesso de vazamento de óleo pelo compressor devido à perda de torque dos parafusos do prato difusor causados por vibração excessiva do sistema. A vibração tem origens em: tubulações de entrada de ar ou de saída de gases mau fixadas ou problemas internos do motor. Elas provocam a perda de torque dos parafusos permitindo o vazamento de óleo e a falha do turbo."
+        },
+        {
+          "item": "VB (06)",
+          "title": "VB (06) — Deficiência de suporte no sistema de escape",
+          "text": "A carcaça central apresenta desgastes excessivos ou quebras no flange de fixação com a carcaça da turbina, indicando vibração excessiva por deficiência de fixação do sistema de escape. Tal problema ocasiona vazamento dos gases de escape e por conseguinte, perda de potência e vazamento de óleo."
+        }
+      ]
+    },
+    {
+      "code": "SI",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Utilização de silicone nas interfaces do produto / Silicone na entrada e/ou retorno de óleo",
+      "cause": "Silicone na entrada e/ou retorno de óleo",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "SI (01)",
+          "title": "SI (01) — Silicone restringindo fluxo nas galerias de lubrificação",
+          "text": "Foi constatada a adição de silicone na entrada e saída de óleo da carcaça central, e/ou em outros componentes, o que pode afetar e até impedir o correto funcionamento do turboalimentador. Para evitar danos aos componentes internos e garantir a eficiência e durabilidade do sistema, não se deve aplicar silicone ao turbo, pois isso pode liberar resíduos e partículas que danificam os componentes internos, restringem o fluxo de óleo, impedem seu livre escoamento e causam lubrificação insuficiente, intermitente, contaminação do óleo lubrificante ou até mesmo vazamentos."
+        },
+        {
+          "item": "SI (02)",
+          "title": "SI (02) — Degradação térmica e carbonização de silicone/colas",
+          "text": "O turboalimentador opera em temperaturas extremamente elevadas, especialmente na área da turbina. O uso de \"massas\" ou silicones em ambientes com essas temperaturas não é permitido, pois esses materiais podem se degradar com o calor, formando resíduos que, ao carbonizarem, podem obstruir o sistema e reduzir a eficiência térmica e o desempenho do conjunto."
+        },
+        {
+          "item": "SI (03)",
+          "title": "SI (03) — Silicone na flange de retorno causando refluxo e vazamento",
+          "text": "Os componentes do turbo não apresentam irregularidades responsáveis pelos vazamentos de óleo conforme reclamado. Este foi causado por uso indevido de vedantes (silicone, cola, etc) na flange de retorno de óleo do turbo. Não é recomendado utilizar nenhum destes tipos de vedantes ou similares nestes locais, pois provocam obstruções ao fluxo de óleo de volta ao cárter provocando os vazamentos de óleo."
+        },
+        {
+          "item": "SI (04)",
+          "title": "SI (04) — Pedaços de junta e silicone na carcaça central",
+          "text": "O retorno de óleo na carcaça central do turbo apresenta adição de silicone e/ou pedaços de juntas. Foi encontrado pedaços de material similar a junta dentro da carcaça central. Este procedimento de instalação é incorreto e faz com que haja restrição do fluxo de óleo do turbo, impedindo seu livre escoamento ao cárter do motor, ocasionando vazamentos de óleo pela turbina e compressor."
+        },
+        {
+          "item": "SI (05)",
+          "title": "SI (05) — Restrição no retorno provocando vazamento pelo compressor",
+          "text": "O retorno de óleo na carcaça central do turbo apresenta adição de silicone. Este procedimento de instalação é incorreto e faz com que haja restrição do fluxo de óleo do turbo, impedindo seu livre escoamento ao cárter do motor, ocasionando vazamentos de óleo pela parte do compressor como verificado nas fotos."
+        }
+      ]
+    },
+    {
+      "code": "MN",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Produto comercializado no OEM, fornecido diretamente para a montadora",
+      "cause": "Produto fornecido para Montadoras",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "MN (01)",
+          "title": "MN (01) — Produto OEM fornecido para concessionário da montadora",
+          "text": "Trata-se de um produto comercializado no OEM, fornecido diretamente para a montadora do veículo. Nestes casos, a solicitação de garantia e o encaminhamento da peça devem ser direcionados ao respectivo concessionário."
+        },
+        {
+          "item": "MN (02)",
+          "title": "MN (02) — Peça OEM não coberta por garantia direta Aftermarket",
+          "text": "O produto em questão é comercializado na condição OEM (Original Equipment Manufacturer), sendo fornecido diretamente à montadora do veículo. Nestes casos, a solicitação de garantia e o encaminhamento da peça devem ser realizados exclusivamente por meio do concessionário autorizado correspondente. Importante destacar que a garantia oferecida pela fábrica é válida apenas para produtos aftermarket e remanufaturados. Além disso, os turbos dessas categorias utilizam plaquetas de identificação distintas, diferenciando-se dos produtos OEM."
+        }
+      ]
+    },
+    {
+      "code": "PL",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Sem plaqueta - Não é possível identificar o código e número de série",
+      "cause": "Sem Plaqueta - Sem identificação",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "PL (01)",
+          "title": "PL (01) — Ausência de plaqueta identificadora / Perda de garantia",
+          "text": "A solicitação de garantia é automaticamente invalidada quando o produto chega sem a plaqueta. Isso ocorre porque não é possível identificar o código, o número de série e, consequentemente, comprovar a originalidade do produto."
+        },
+        {
+          "item": "PL (02)",
+          "title": "PL (02) — Impossibilidade de rastreio fabril e comprovação de vigência",
+          "text": "Turboalimentador sem a plaqueta de identificação - Sem a plaqueta não é possível identificar a data de fabricação, sem a qual não é possível identificar se a peça encontra-se ainda no prazo de garantia. A garantia é válida por 1 (um) ano a contar da data de fabricação, ou 1 (um) ano a partir da nota fiscal de venda. Desde que, todo o prazo, não exceda 2 (dois) anos após a data de fabricação."
+        }
+      ]
+    },
+    {
+      "code": "TE",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Marcas de superaquecimento e desgaste dos componentes / Temperatura elevada nos gases de escape",
+      "cause": "Temperatura elevada nos gases de escape",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "TE (01)",
+          "title": "TE (01) — Coloração avermelhada por excesso de combustível ou restrição",
+          "text": "A carcaça central e o rotor da turbina apresentam sinais de coloração avermelhada ou alaranjada, enquanto o conjunto eixo-rotor exibe coloração escura e/ou desgastes excessivos. As possíveis causas incluem admissão de ar entupida, bloqueada ou obstruída, problemas na injeção que geram excesso de combustível na mistura de combustão, ou restrição e/ou obstrução na saída dos gases. Esses problemas podem resultar em aumento da temperatura na turbina, provocando vazamentos e cristalização do óleo na carcaça central, gerando desbalanceamento do conjunto, desempenho reduzido, travamento do eixo e até mesmo a quebra do turbo."
+        },
+        {
+          "item": "TE (02)",
+          "title": "TE (02) — Trinca na entrada de gases por choque térmico",
+          "text": "A trinca presente da entrada de gases é causada por temperaturas elevadas dos gases de escape.Tem origens em: admissão de ar estrangulada ou obstruída, excesso de dosagem de combustível na mistura, ou problema de injeção e/ou restrição na saída dos gases, o que eleva a temperatura na turbina fragilizando sua estrutura."
+        },
+        {
+          "item": "TE (03)",
+          "title": "TE (03) — Erosão e desprendimento de material na carcaça de turbina",
+          "text": "Trincas, desgastes e despreendimento de material presentes na carcaça da turbina são decorrentes de erosão causada por temperatura elevada dos gases escape. Resfriamento insuficiente do ar de admissão, excesso de dosagem de combustível, ponto de injeção incorreto e restrição na entrada de ar são causas comuns para tal problema."
+        },
+        {
+          "item": "TE (04)",
+          "title": "TE (04) — Ponto de injeção incorreto e elevação de temperatura",
+          "text": "Trincas, desgastes ou despreendimento de material prsentes na carcaça da turbina são decorrentes de erosão causada por temperatura elevada dos gases escape. Resfriamento insuficiente do ar de admissão, excesso de dosagem de combustível, ponto de injeção incorreto e restrição na entrada de ar são causas comuns para tal problema."
+        },
+        {
+          "item": "TE (05)",
+          "title": "TE (05) — Fragilização estrutural da carcaça de turbina",
+          "text": "A carcaça da turbina apresenta trincas, desgastes e despreendimento de material decorrente de erosão causada por temperatura elevada dos gases escape. Insuficiente resfriamento do ar de admissão, excesso de dosagem de combustível, ponto de injeção incorreto e restrição na entrada de ar são causas comuns para tal problema."
+        }
+      ]
+    },
+    {
+      "code": "MP",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Danos, avarias, deformações e/ou desgaste excessivo nos componentes / Falha por manuseio de terceiros",
+      "cause": "Falha por manuseio de terceiros",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "MP (01)",
+          "title": "MP (01) — Quedas e transporte inadequado",
+          "text": "Foram constatados danos, avarias, deformações e/ou desgaste excessivo nos componentes. As possíveis causas incluem manuseio incorreto por terceiros, quedas e/ou transporte inadequado. Esses fatores podem resultar em interferências na montagem, fuga de gases, baixa pressão, vazamento de óleo, baixo desempenho e perda de potência do veículo."
+        },
+        {
+          "item": "MP (02)",
+          "title": "MP (02) — Avarias no bocal de saída de ar impedindo fixação",
+          "text": "O bocal da saída de ar da carcaça do compressor apresenta avarias decorrente de manuseio inadequado por terceiros, o dano impede a correta fixação do coletor de ar, ocasionando fuga de ar, baixa pressão, vazamento de óleo, baixo desempenho e perda de potência do veículo."
+        },
+        {
+          "item": "MP (03)",
+          "title": "MP (03) — Impacto deformando geometria da carcaça do compressor",
+          "text": "O bocal de entrada de ar da carcaça do compressor apresenta marcas e deformações decorrentes de falhas de manuseio e/ou quedas durante o transporte ou instalação. A queda do turboalimentador deforma a geometria da carcaça do compressor fazendo com que haja contato direto entre carcaça e rotor, impedindo seu movimento."
+        },
+        {
+          "item": "MP (04)",
+          "title": "MP (04) — Aplicação de material estranho na entrada de gases",
+          "text": "Pelas fotos pode-se verificar o uso de material estranho na entrada de gases do turboalimentador. Este é um procedimento de instalação não recomendado, pois, pode contaminar o turbo, danificar o rotor da turbina, provocar o desbalanceamento do conjunto, prejudicando seu correto funcionamento e podendo levá-lo a quebra."
+        },
+        {
+          "item": "MP (05)",
+          "title": "MP (05) — Interferência mecânica externa rompendo válvula Wastegate",
+          "text": "A quebra da válvula Wastegate foi consequência de possível montagem com interferência externa, evidenciado pelo desgaste na mangueira da válvula (Foto 6.5). O contato com qualquer acessório do motor ou agente externo provoca a quebra da válvula e por consequência há perca de potência do turboalimentador."
+        },
+        {
+          "item": "MP (06)",
+          "title": "MP (06) — Deformação no suporte do atuador por batidas",
+          "text": "O suporte da válvula Wastegate apresenta deformações causadas por agentes externos. Pancadas, batidas, falha por manuseio no transporte, instalação e demais são as principais causas. A deformação no suporte altera o ângulo e o curso do atuador, descalibrando a válvula e impedindo o seu correto funcionamento. Podendo provocar baixo desempenho, overspeed, vazamento de óleo e quebra do turboalimentador."
+        },
+        {
+          "item": "MP (07)",
+          "title": "MP (07) — Tomada de pressão do atuador danificada",
+          "text": "O atuador da válvula Wastegate está danificado. Entrada da tomada de pressão apresenta dano causado por agente externo. Provável dano causado por aplicação incorreta em veículos cuja montagem sofre interferência de outros componentes acessórios."
+        },
+        {
+          "item": "MP (08)",
+          "title": "MP (08) — Remoção indevida do parafuso do rotor do compressor",
+          "text": "O turbocompressor teve suas caraterísiticas originais alteradas. O parafuso de fixação do roto do compressor foi removido e substituído por outro. A remoção do parafuso prejudica a calibração do balanceamento, perdendo-se o desempenho correto."
+        },
+        {
+          "item": "MP (09)",
+          "title": "MP (09) — Alteração na abraçadeira e haste de calibração",
+          "text": "A válvula Wastegate sofreu alterações. A abraçadeira que prende a mangueira de pressão foi alterada, e a haste arepsenta sinais de alteração da calibração. Qualquer alteração do turbo ou de seus componentes, sem prévia autorização do fabricante, torna inválida qualquer solicitação à garantia."
+        }
+      ]
+    },
+    {
+      "code": "CE",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Desgastes excessivos dos componentes / Excesso de contrapressão no escape",
+      "cause": "Excesso de contrapressão no escape",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "CE (01)",
+          "title": "CE (01) — Contrapressão no escape forçando esforços axiais",
+          "text": "A base do rotor da turbina e o prato protetor térmico apresentam desgastes excessivos, indicando excesso de contrapressão no sistema de escape do veículo. Isso pode causar esforços axiais no eixo, resultando em desgastes excessivos do rotor e dos componentes de vedação, provocando vazamentos de óleo, aumento das folgas, desbalanceamento do conjunto eixo-rotor e até quebra. As causas podem incluir restrição dos dutos de escapamento, silencioso danificado ou obstruído, tubulação de escape danificada e uso excessivo de freio motor."
+        },
+        {
+          "item": "CE (02)",
+          "title": "CE (02) — Raspagem da base do rotor com a carcaça central",
+          "text": "A base rotor da turbina apresenta desgaste decorrente de raspagem com a carcaça central. Isto é devido a um excesso de compressão no sistema de escape. Tal problema tem origem em deficiência de admissão de ar, obstrução da tubulação de ar, ou restrição dos dutos de escape, que força axialmente o eixo contra a carcaça central ocasionando desgastes excessivos do rotor e dos componentes internos, gerando folga axial e radial, vazamento de óleo, desbalanceamento do conjunto eixo rotor podendo levá-lo a quebra."
+        },
+        {
+          "item": "CE (03)",
+          "title": "CE (03) — Contato metal-metal no prato térmico",
+          "text": "A base rotor da turbina e o prato térmico apresentam desgastes excessivos decorrentes de contato metal com metal. Isto é devido a excessos de contrapressão no sistema de escape do veículo. E tem origens em: Deficiência de admissão de ar, obstrução da tubulução de ar para o turbo ou restrição dos dutos de escapamento como, silencioso danificado ou obstruído, tubulação de escape danificada e/ou uso excessivo de freio motor. Estes fatores, causas esforços axiais no eixo, ocasionando desgastes excessivos do rotor e dos componentes internos, gerando folga axial e radial, vazamento de óleo, desbalanceamento do conjunto eixo rotor podendo levá-lo a quebra."
+        },
+        {
+          "item": "CE (04)",
+          "title": "CE (04) — Quebra do alojamento do anel-pistão e arruelas de encosto",
+          "text": "A base rotor da turbina, o alojamento do anel-pistão, as arruelas de encosto e a flange da carcaça central apresentam marcas de desgastes excessivos e quebras decorrentes da contrapressão excessiva no sistema de escape do veículo. Tem origens em: Restrição dos dutos de escapamento, silencioso danificado ou obstruído, tubulação de escape danificada e/ou uso excessivo de freio motor. Estes fatores, causas esforços axiais no eixo, ocasionando desgastes excessivos do rotor e dos componentes internos, gerando folga axial e radial, vazamento de óleo, desbalanceamento do conjunto eixo rotor podendo levá-lo a quebra."
+        }
+      ]
+    },
+    {
+      "code": "AL",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Características originais do produto apresentam indícios de terem sido alteradas / Violação",
+      "cause": "Alteração dos padrões originais de fábrica",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "AL (01)",
+          "title": "AL (01) — Desmontagem ou intervenção não autorizada",
+          "text": "As características originais do turbocompressor apresentam indícios de terem sido alteradas. A solicitação de garantia é automaticamente invalidada se o turboalimentador for desmontado ou remontado por qualquer indivíduo ou empresa, independentemente da qualificação técnica, sem prévia autorização por escrito da BorgWarner."
+        },
+        {
+          "item": "AL (02)",
+          "title": "AL (02) — Rompimento de lacre de tinta na porca do rotor",
+          "text": "O turbocompressor teve as suas características originais de fábrica alteradas. Porca da unidade retirada, evidenciado pela diferença no lacre de tinta usado na porca e no rotor. Tal mudança ocasiona a perda do balanceamento do eixo rotor, como consequência tem-se: raspgem das aletas na carcaça do compressor e desgastes excessivos de eixo e mancais."
+        },
+        {
+          "item": "AL (03)",
+          "title": "AL (03) — Ângulo da carcaça e haste do atuador alterados",
+          "text": "O turbocompressor teve suas características originais alteradas. A haste do atuador da válvula Wastegate está fora da posição correta devido a alteração de ângulos na carcaça da turbina do turbo. Esta alteração não é permitida em turbos que possuem a válvula Wastegate, pois altera o curso de ação da válvula, perdendo sua calibração, provocando perda de pressão, baixo desempenho no veículo, vazamentos e podendo levá-lo a quebra."
+        },
+        {
+          "item": "AL (04)",
+          "title": "AL (04) — Haste da Wastegate fora de calibragem",
+          "text": "O turbocompressor teve suas características originais alteradas. A haste do atuador da válvula Wastegate está fora da posição correta devido a alteração de ângulos na carcaça da turbina do turbo. Esta alteração não é permitida em turbos que possuem a válvula Wastegate, pois altera o curso de ação da válvula, perdendo sua calibração e provocando perda de pressão e baixo desempenho no veículo."
+        },
+        {
+          "item": "AL (05)",
+          "title": "AL (05) — Violação de porca de calibragem do atuador",
+          "text": "O turbocompressor teve suas características originais alteradas. A porca da haste do atuador da válvula Wastegate está fora da posição correta, evidenciado pela diferença na posição do lacre. Esta intervenção na porca altera a calibração da válvula Wastegate podendo provocar excesso ou baixa pressão de turbo, baixo desempenho e perda de potência no veículo, vazamentos de óleo, excesso de rotação e quebra completa do turboalimentador."
+        },
+        {
+          "item": "AL (06)",
+          "title": "AL (06) — Parafuso de fixação removido e corpo danificado",
+          "text": "O turbocompressor teve suas características originais alteradas. O parafuso de fixação da válvula wastegate foi removido e a válvula sofreu danos externos. A remoção do parafuso prejudica a calibração da válvula, pois esta fica solta, perdendo-se o desempenho correto. Os danos provocados por agentes externos, danificaram o corpo do atuador compromento seu correto acionamento."
+        },
+        {
+          "item": "AL (07)",
+          "title": "AL (07) — Trava da carcaça do compressor fora de posição",
+          "text": "O turbocompressor teve suas características originais alteradas. A trava da carcaça do compressor está fora da posição correta. Ficam automaticamente canceladas as coberturas de garantia se houver alteração do produto por qualquer indivíduo ou empresa, independentemente de sua qualificação técnica sem prévia autorização por escrito da BorgWarner."
+        },
+        {
+          "item": "AL (08)",
+          "title": "AL (08) — Danos externos na válvula Wastegate",
+          "text": "O turbocompressor teve suas características originais alteradas. A válvula Wastegate sofreu danos externos, tal falha implica diretamente na performance do turboalimentador. Fica automaticamente cancelada a cobertura de garantia se houver alteração do produto por qualquer indivíduo ou empresa, independentemente de sua qualificação técnica sem prévia autorização por escrito da BorgWarner."
+        },
+        {
+          "item": "AL (09)",
+          "title": "AL (09) — Produto desmontado sem anuência BorgWarner",
+          "text": "O turbocompressor teve suas características originais alteradas. Ficam automaticamente canceladas as coberturas de garantia em casos que o produto for desmontado por qualquer individuo ou empresa, independente de qualificação técnica sem prévia autorização da por escrito da BorgWarner."
+        },
+        {
+          "item": "AL (10)",
+          "title": "AL (10) — Danos estruturais ao conjunto atuador",
+          "text": "O turbocompressor teve suas características originais alteradas. A válvula Wastegate sofreu danos externos, tal falha implica diretamente na performance do turboalimentador. Fica automaticamente cancelada a cobertura de garantia se houver alteração do produto por qualquer indivíduo ou empresa, independentemente de sua qualificação técnica sem prévia autorização por escrito da BorgWarner."
+        },
+        {
+          "item": "AL (11)",
+          "title": "AL (11) — Conjunto violado / Desmontado / Tentativa de reparo",
+          "text": "CONJUNTO VIOLADO/DESMONTADO/TENTATIVA REPARO. A peça apresenta claros indícios de tentativa de recondicionamento ou reparo por terceiros não autorizados."
+        }
+      ]
+    },
+    {
+      "code": "VN",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Marcas de superaquecimento e desgaste dos componentes / Eixo com Verniz",
+      "cause": "Eixo com Verniz",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "VN (01)",
+          "title": "VN (01) — Formação de verniz no corpo do eixo",
+          "text": "O conjunto eixo-rotor apresenta marcas de superaquecimento, coloração escura, desgastes excessivos e formação de verniz no corpo do eixo. As causas possíveis incluem temperatura elevada, baixa pressão e/ou vazão insuficiente do óleo lubrificante. Esses problemas podem causar desgaste excessivo dos mancais de eixo, vazamento de óleo, raspagem dos rotores nas carcaças e até mesmo a quebra do turbo."
+        }
+      ]
+    },
+    {
+      "code": "AP",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Aplicação do turbocompressor em um veículo incorreto / Aplicação Incorreta",
+      "cause": "Aplicação Incorreta",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "AP (01)",
+          "title": "AP (01) — Divergência de aplicação / Catálogo BorgWarner não observado",
+          "text": "Foi identificada a aplicação do turbocompressor em um veículo incorreto. As possíveis causas incluem a não observação das informações de aplicação, motor, ano e código original disponíveis em nosso catálogo. Isso pode resultar em funcionamento inadequado do turbocompressor e do veículo, baixo desempenho, perda de potência e até a quebra do turboalimentador."
+        },
+        {
+          "item": "AP (02)",
+          "title": "AP (02) — Aplicação indevida de turbo de caminhão em ônibus urbano",
+          "text": "Quebra abrupta do rotor do compressor é o tipo característico de falha devido à aplicação incorreta do turboalimentador em ônibus. O turbo com PN 53249887208 deve ser aplicado somente em caminhões. Por possuir rotor em alumínio, não pode se aplicado em ônibus, devido ao ciclo mais intenso de trabalho e de esforços aos quais estas aplicações são submetidas. Devendo-se aplicar turbos com rotor de titânio."
+        },
+        {
+          "item": "AP (03)",
+          "title": "AP (03) — Necessidade mandatória de rotor em titânio para ciclo severo",
+          "text": "Quebra abrupta da palheta do rotor do compressor é o tipo característico de falha devido à aplicação incorreta do turboalimentador em aplicações que devem utilizar turbos com rotor do compressor em titânio. O turbo com PN 53249887208 deve ser aplicado somente em caminhões. Por possuir rotor em alumínio, não pode se aplicado em ônibus, devido ao ciclo mais intenso de trabalho e de esforços aos quais estas aplicações são submetidas. Devendo-se aplicar o turbo 53249887118."
+        },
+        {
+          "item": "AP (04)",
+          "title": "AP (04) — Incompatibilidade de Part Number para modelo de chassi",
+          "text": "O turboalimentador 53169887155 não deve ser aplicado nos modelos Mercedez-Benz OF 1418. Pois, sua aplicação pode ocasionar funcionamento inadequado, baixo desemepenho, perca de potência e quebra do turboalimentador. A aplicação correta é o turbo 53169887183."
+        },
+        {
+          "item": "AP (05)",
+          "title": "AP (05) — Não intercambialidade de modelos com potências semelhantes",
+          "text": "Este turboalimentador não é compatível com o veículo em questão. Embora os motores possam apresentar potências nominais semelhantes, os turbos possuem especificações técnicas distintas, o que torna sua intercambialidade inviável. A utilização de um modelo em substituição ao outro compromete o desempenho, a durabilidade e a confiabilidade do sistema, além de invalidar eventuais garantias."
+        },
+        {
+          "item": "AP (06)",
+          "title": "AP (06) — Fadiga em trajeto urbano severo por rotor de alumínio",
+          "text": "Aplicação incorreta do turboalimentador. A peça analisada possui rotor de alumínio fundido, o que a torna inadequada para veículos que operam predominantemente em trajetos urbanos. Nessa condição de uso, o turbo é submetido a ciclos constantes de carga e descarga, gerando esforços repetitivos e fenômenos de fadiga. Para esse tipo de aplicação, recomenda-se a utilização de peças equipadas com rotor de titânio, material mais resistente a esses ciclos térmicos e mecânicos."
+        },
+        {
+          "item": "AP (07)",
+          "title": "AP (07) — Exigência de rotor de alta resistência para regime urbano",
+          "text": "Aplicação incorreta do turboalimentador. A unidade em análise possui rotor de alumínio fundido, o que a torna inadequada para veículos utilizados em trajetos urbanos. Nessas condições de uso, o motor e seus componentes, incluindo o turboalimentador, são submetidos a ciclos frequentes de variação de carga, resultando em esforços repetitivos e processos de fadiga térmica e mecânica. Tais condições exigem a utilização de rotores fabricados em materiais de maior resistência, como o titânio, que oferecem maior durabilidade e desempenho sob regimes severos de operação."
+        }
+      ]
+    },
+    {
+      "code": "PQ",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Marcas de superaquecimento e desgaste dos componentes / Parada brusca do motor a quente",
+      "cause": "Parada brusca do motor a quente",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "PQ (01)",
+          "title": "PQ (01) — Parada brusca a quente / Interrupção instantânea do fluxo de óleo",
+          "text": "O conjunto eixo-rotor apresenta marcas de superaquecimento, coloração escura e desgastes excessivos, especialmente na área dos mancais, indicando parada brusca do motor ainda quente. Isso interrompe momentaneamente a lubrificação dos componentes do conjunto central, podendo causar desgaste acelerado, folgas excessivas, perda de potência, desbalanceamento e até quebra do turbo."
+        },
+        {
+          "item": "PQ (02)",
+          "title": "PQ (02) — Superaquecimento em alta rotação / Danos severos nos mancais",
+          "text": "O conjunto eixo-rotor apresenta evidências visuais de superaquecimento, manifestadas por coloração escura e desgaste excessivo, particularmente nas áreas próximas aos mancais. Tais sinais indicam que o motor sofreu uma parada brusca enquanto ainda operava em alta temperatura. Considerando que o turbo opera a altíssimas rotações, mesmo breve período sem lubrificação adequada podem causar danos severos. A interrupção temporária da lubrificação dos componentes do conjunto central pode resultar em desgaste acelerado dos componentes internos, aumento das folgas, redução da eficiência e potência do equipamento, desbalanceamento do conjunto, em casos extremos, a quebra do turboalimentador."
+        }
+      ]
+    },
+    {
+      "code": "FB",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Outros Fabricantes. Produto não pertence à BorgWarner",
+      "cause": "Outros Fabricantes",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "FB (01)",
+          "title": "FB (01) — Turbo não fabricado pela BorgWarner",
+          "text": "A solicitação de garantia é automaticamente invalidada, pois o turboalimentador não foi produzido pela BorgWarner."
+        },
+        {
+          "item": "FB (02)",
+          "title": "FB (02) — Peça de terceiros / Fabricação alheia",
+          "text": "O turbo enviado não é de Fabricação BorgWarner."
+        },
+        {
+          "item": "FB (03)",
+          "title": "FB (03) — Peça não original BorgWarner",
+          "text": "Este turbo não é original BorgWarner."
+        }
+      ]
+    },
+    {
+      "code": "RO",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Falhas devido a restrição no retorno de óleo",
+      "cause": "Restrição no retorno de óleo",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "RO (01)",
+          "title": "RO (01) — Restrição no escoamento e pressurização do cárter",
+          "text": "Falhas relacionadas a vazamentos de óleo podem ocorrer devido a restrições no retorno de óleo ou pressurização do cárter, que impedem o correto escoamento do óleo pelo canal de retorno. Isso faz com que o óleo se acumule dentro da carcaça central, podendo vazar tanto pelo lado do compressor quanto pelo lado da turbina do turboalimentador. Esses problemas podem causar desgaste excessivo dos mancais de eixo, vazamento de óleo, raspagem dos rotores nas carcaças e até mesmo a quebra do turbo. A lubrificação adequada é crucial para evitar atrito e garantir o funcionamento eficiente do sistema."
+        },
+        {
+          "item": "RO (02)",
+          "title": "RO (02) — Cristalização de óleo por obstrução na tubulação de retorno",
+          "text": "Vazamento e cristalização de óleo na carcaça central e na base do rotor da turbina tem as seguintes possíveis causas: Tubulação de retorno de óleo obstruída, respiro do cartér obstruído, o que provoca excesso de pressão no cárter impedindo o retorno do óleo e causando o vazamento. Além de possível restrição e contrapressão no escape de gases após o turbo."
+        }
+      ]
+    },
+    {
+      "code": "AT",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Defeito no Atuador / Válvula WG",
+      "cause": "Defeito no Atuador / Válvula WG",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "AT",
+          "title": "AT — Defeito mecânico ou externo no atuador / Válvula WG",
+          "text": "Defeito constatado no atuador e/ou válvula Wastegate. O acionamento apresenta irregularidade ou limitação mecânica de curso decorrente de esforço externo ou contaminação."
+        }
+      ]
+    },
+    {
+      "code": "VE",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Desgastes excessivos dos componentes / Excesso de vibração no escape (Mancais)",
+      "cause": "Excesso de vibração no escape (Mancais)",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "VE (01)",
+          "title": "VE (01) — Desgaste por contato constante nos alojamentos dos mancais",
+          "text": "Os mancais de eixo apresentam desgastes por contato constante no alojamento da carcaça central, possivelmente causados por excesso de vibração proveniente do sistema de escape do veículo. Isso pode resultar em desgaste acelerado, folgas excessivas, perda de potência, desbalanceamento e até quebra do turbo."
+        }
+      ]
+    },
+    {
+      "code": "SJ",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Excesso de sujeira, fuligem, poeira, detritos nas carcaças central e de turbina / Sujeira na Carcaça Central",
+      "cause": "Sujeira na Carcaça Central",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "SJ (01)",
+          "title": "SJ (01) — Uso de juntas velhas ou contaminantes nas entradas de gases/óleo",
+          "text": "Foi constatado um excesso de sujeira, poeira, detritos e/ou contaminantes nas carcaças central e de turbina, o que pode afetar e até impedir o correto funcionamento do turboalimentador. Para evitar danos aos componentes internos e garantir a eficiência e durabilidade do sistema, não se deve aplicar juntas velhas e/ou desgastadas ou silicone nas entradas de gases e/ou óleo do Turbocompressor, pois isso pode liberar resíduos e partículas que danificam os componentes internos."
+        }
+      ]
+    },
+    {
+      "code": "PO",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Excesso de sujeira, fuligem, poeira, detritos na carcaça e no rotor do compressor / Rotor do compressor com materiais sujos",
+      "cause": "Rotor do compressor e/ou carcaça com materiais sujos",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "PO (01)",
+          "title": "PO (01) — Admissão contaminada gerando desbalanceamento e vazamento",
+          "text": "Foi constatado um excesso de sujeira, fuligem, poeira, detritos e/ou contaminantes na carcaça e no rotor do compressor. As possíveis causas incluem um filtro de ar sujo ou obstruído, que limita a entrada de ar no compressor e prejudica a qualidade do ar admitido, contaminando-o com partículas prejudiciais ao motor. Esses problemas podem resultar em fluxo de ar insuficiente, perda de potência, baixo desempenho, vazamentos de óleo, aumento da temperatura dos gases de escape e do óleo lubrificante, desgaste dos mancais e do eixo, além de desbalanceamento do conjunto eixo-rotor."
+        }
+      ]
+    },
+    {
+      "code": "FI",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Excesso de sujeira, fuligem, poeira, detritos na carcaça da turbina / Falha Sistema de Injeção",
+      "cause": "Falha Sistema de Injeção",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "FI (01)",
+          "title": "FI (01) — Excesso de combustível na mistura / Depósitos de carbono",
+          "text": "A carcaça da turbina apresenta indícios de excesso de fuligem e sujeira. As possíveis causas incluem falha no sistema de injeção diesel e mistura ar-combustível com excesso de combustível. Esses problemas podem resultar em combustão ineficiente e depósitos de carbono na carcaça da turbina, obstruindo a passagem de gases e prejudicando o desempenho do turboalimentador."
+        }
+      ]
+    },
+    {
+      "code": "OV",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Quebra do rotor do compressor / Overspeed - Excesso de rotação",
+      "cause": "Overspeed - Execesso de rotação",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "OV (01)",
+          "title": "OV (01) — Rotação de trabalho excedida / Cisalhamento de rotor",
+          "text": "Foi evidenciada a quebra do rotor do compressor. As possíveis causas incluem exceder o limite de rotação do conjunto eixo-rotor (ao ultrapassar o limite de rotação de trabalho, o rotor do compressor fragiliza até cisalhar), aplicação incorreta do turboalimentador em veículos diferentes do especificado, alteração da calibração da válvula wastegate, obstrução da entrada de ar, filtro de ar saturado, vazamentos de ar na tubulação após o turbo e/ou motor desregulado ou operando em regime superior ao recomendado. Esses problemas podem resultar em desgaste prematuro dos componentes, desbalanceamento do conjunto eixo-rotor, perda de potência e até a quebra do rotor da turbina devido ao funcionamento em rotações acima do permitido."
+        },
+        {
+          "item": "OV (02)",
+          "title": "OV (02) — Deformação das palhetas e microtrincas por overspeed",
+          "text": "Deformação das palhetas do rotor do compressor e quebra abrupta da base são causadas por overspeed. Isto é, provocado por rotações elevadas, acima das condições normais de funcionamento. Causando a deformação das palhetas do rotor, fragilização, microtrincas e levando o rotor à quebra. Tem como origem em: Admissão de ar estrangulada ou obstruída; Filtro de ar danificado, saturado ou obstruído; Tubulação de admissão e intercooler com vazamentos ou avarias, problemas no coletor de admissão; Ou motor desregulado e/ou incorreto para a aplicação do turbo."
+        },
+        {
+          "item": "OV (03)",
+          "title": "OV (03) — Fuga de ar nos coletores gerando sobrevelocidade",
+          "text": "As aletas do rotor do compressor apresentam deformações em seu perfil indicando excesso de rotação do eixo-rotor. Este caso, chamado de overspeed, é decorrente de possíveis vazamentos de ar nos coletores ou estrangulamento e vazamento de ar na tubulação do sistema de admissão. Com isto, há o desgaste excessivo dos componentes internos, desbalanceamento do conjunto eixo rotor, raspagem do rotor e eixo nas carcaças, perda de potência, vazamento de óleo e quebra do conjunto."
+        }
+      ]
+    },
+    {
+      "code": "MFE",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Montagem fora do especificado / Falta de componente",
+      "cause": "Montagem fora do especificado (Falta de componente)",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "MFE (01)",
+          "title": "MFE (01) — Utilização de processos ou componentes fora de especificação",
+          "text": "Foi identificado que o turbocompressor apresenta problemas relacionados à montagem e/ou fabricação, os quais podem comprometer seu desempenho, eficiência e durabilidade, além de afetar o funcionamento do veículo. As possíveis causas incluem a falta de componentes, a utilização de componentes e/ou processos de montagem fora das especificações, entre outros problemas de produção. Tais fatores podem gerar interferências na montagem, vazamento de gases, baixa pressão, fuga de óleo, redução de desempenho e perda de potência do veículo."
+        },
+        {
+          "item": "MFE (02)",
+          "title": "MFE (02) — Turbo incompleto / Ausência de componentes vitais",
+          "text": "Turbo incompleto para análise. Está faltando os componentes do turbo."
+        }
+      ]
+    },
+    {
+      "code": "WGP",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Conjunto atuador e a válvula wastegate do atuador danificados",
+      "cause": "Conjunto atuador e a válvula wastegate do atuador danificados",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "WGP (01)",
+          "title": "WGP (01) — Atuador/Wastegate desregulada ou fora de posição",
+          "text": "Foi constatado que o conjunto atuador e a válvula wastegate do atuador estão danificados, regulados incorretamente ou fora da posição correta. A válvula wastegate controla a quantidade de gases de escape que passam pela carcaça da turbina do turbocompressor, influenciando diretamente a pressão de sobrealimentação e o funcionamento do turbocompressor, impactando o desempenho e a eficiência do motor. As possíveis causas incluem danos por aplicação incorreta em veículos cuja montagem sofre interferência de outros componentes acessórios, manuseio inadequado por terceiros, quedas e/ou transporte inadequado. Esses problemas podem resultar em perda de potência, falta de pressão no turbo, aumento da carga sobre o motor, excesso de pressão no turbo e até superaquecimento do motor."
+        },
+        {
+          "item": "WGP (02)",
+          "title": "WGP (02) — Pico de tensão elétrica acionando modo de segurança",
+          "text": "A análise realizada por meio do nosso equipamento de diagnóstico evidenciou que a peça sofreu um pico de tensão, o que provocou a ativação do modo de segurança do atuador, reduzindo assim a função do turboalimentador."
+        }
+      ]
+    },
+    {
+      "code": "CC",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Excesso de compressão no carter",
+      "cause": "Excesso de compressão no carter",
+      "result_suggestion": "IMPROCEDENTE",
+      "items": [
+        {
+          "item": "CC (01)",
+          "title": "CC (01) — Óleo queimado no prato térmico por excesso de compressão no cárter",
+          "text": "O rotor compressor apresenta sinais de fuligem indicando possível restrição do filtro de ar. Os sinais de acúmulo de óleo queimado no interior do prato térmico remetem a um excesso de compressão no cárter ou obstrução do respiro do motor. Exame dimensional do colo do mancal, canaleta e anéis estão em ordem, com a função de vedação de óleo não prejudicada."
+        }
+      ]
+    },
+    {
+      "code": "0KM",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Porca da unidade solta, não foi aplicado o devido torque durante o processo de montagem",
+      "cause": "Torque insuficiente de fábrica",
+      "result_suggestion": "PROCEDENTE",
+      "items": [
+        {
+          "item": "0KM (01)",
+          "title": "0KM (01) — Porca da unidade solta / Falta de torque de montagem (Procedente)",
+          "text": "Porca da unidade solta, não foi aplicado o devido torque durante o processo de montagem de fábrica. Defeito no processo de montagem fabril constatado em perícia de bancada técnica."
+        }
+      ]
+    },
+    {
+      "code": "DP",
+      "category": "DIAGNOSTICO",
+      "product_line": "AMBOS",
+      "description": "Defeito no processo de fabricação do componente (PROCEDENTE)",
+      "cause": "Desvio de fabricação BorgWarner",
+      "result_suggestion": "PROCEDENTE",
+      "items": [
+        {
+          "item": "DP",
+          "title": "DP — Defeito comprovado de processo de fabricação (Procedente)",
+          "text": "Inspeção pericial e ensaios metalográficos comprovaram desvio dimensional e defeito de processo de fabricação da fábrica BorgWarner. Garantia procedente autorizada com direito a crédito financeiro ou substituição da peça."
+        }
+      ]
+    },
+    {
+      "code": "DM",
+      "category": "DIAGNOSTICO",
+      "product_line": "AMBOS",
+      "description": "Defeito metalúrgico / material fora de especificação (PROCEDENTE)",
+      "cause": "Falha metalúrgica na matéria-prima",
+      "result_suggestion": "PROCEDENTE",
+      "items": [
+        {
+          "item": "DM",
+          "title": "DM — Defeito metalúrgico / material fora de especificação (Procedente)",
+          "text": "Análise laboratorial constatou falha metalúrgica na matéria-prima ou desvio de dureza/tratamento térmico fora de especificação de engenharia. Garantia procedente autorizada com direito a crédito financeiro ou substituição da peça."
+        }
+      ]
+    },
+    {
+      "code": "DA",
+      "category": "DIAGNOSTICO",
+      "product_line": "TURBOS",
+      "description": "Falha eletromecânica interna no atuador original (PROCEDENTE)",
+      "cause": "Falha interna no atuador eletromecânico original",
+      "result_suggestion": "PROCEDENTE",
+      "items": [
+        {
+          "item": "DA",
+          "title": "DA — Falha interna no atuador eletromecânico original (Procedente)",
+          "text": "Diagnóstico computadorizado de atuador Wastegate original comprovou falha interna no enrolamento eletromecânico sem indícios de violação ou sobretensão externa. Garantia procedente autorizada."
+        }
+      ]
+    }
+  ]
+}
